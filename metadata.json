@@ -1,0 +1,6 @@
+{
+  "name": "ZAMDAI",
+  "description": "Private native Android AI workspace supporting downloadable open-source LiteRT-LM models and custom external AI APIs with Claude-inspired warm editorial design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

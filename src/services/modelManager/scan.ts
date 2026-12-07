@@ -1,4 +1,4 @@
-import { isCompanionFile, splitGgufPartNames } from '@offgrid/models';
+import { isCompanionFile, splitGgufPartNames } from '@Zamdai/models';
 import { getSDImageModels, getSDImagePackFiles, isSDImageWeight } from '../huggingFaceModelBrowser';
 import RNFS from 'react-native-fs';
 import { statFile } from '../../utils/fileStat';

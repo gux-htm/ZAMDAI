@@ -1,6 +1,6 @@
 import { useCallback } from 'react';
 import { useAppNavigate } from '../navigation/useAppNavigate';
-import type { ModelKind, ReadinessAction } from '@offgrid/features';
+import type { ModelKind, ReadinessAction } from '@Zamdai/features';
 import { allowPermission, openAppSettings } from '../services/osPermissions';
 
 /** The Models tab where each kind of model is found. */

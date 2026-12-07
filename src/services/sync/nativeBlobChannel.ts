@@ -6,7 +6,7 @@ import {
   createBlobMaterial,
   type BlobChannelHost,
   type BlobEndpoint,
-} from '@offgrid/sync';
+} from '@Zamdai/sync';
 import logger from '../../utils/logger';
 
 /**

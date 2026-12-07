@@ -19,7 +19,7 @@ import { isActiveStatus, isQueuedStatus, type DownloadEntry } from '../utils/dow
 import type { ModelKey } from '../utils/modelKey';
 import logger from '../utils/logger';
 
-const ACTIVE_DOWNLOADS_KEY = '@offgrid/active_downloads';
+const ACTIVE_DOWNLOADS_KEY = '@Zamdai/active_downloads';
 
 /** PURE: the in-flight subset worth persisting — active (running/processing) but NOT queued (the
  *  queue owns its own persistence) and not terminal (completed/failed/cancelled). Zero-IO. */

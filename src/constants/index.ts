@@ -1,4 +1,4 @@
-import { t } from '@offgrid/i18n';
+import { t } from '@Zamdai/i18n';
 export {
   MODEL_RECOMMENDATIONS,
   RECOMMENDED_MODELS,
@@ -11,9 +11,9 @@ export {
 // External URLs
 export const WEDNESDAY_URL = 'https://wednesday.is';
 
-// Off Grid AI Desktop: the free, open-source desktop app (not a Pro feature).
+// ZAMDAI Desktop: the free, open-source desktop app (not a Pro feature).
 // Linked from Pro screens and from remote-server discovery alike.
-export const OFF_GRID_DESKTOP_URL = 'https://getoffgridai.co/desktop';
+export const OFF_GRID_DESKTOP_URL = 'https://getZamdaiai.co/desktop';
 export const OFF_GRID_DESKTOP_BENEFIT =
   'More power, same privacy. Run bigger models on your Windows, macOS or Linux computer and keep every device in sync.';
 
@@ -85,9 +85,9 @@ export const VERIFIED_QUANTIZERS: Record<string, string> = {
 
 // Credibility level labels
 export const CREDIBILITY_LABELS = {
-  offgrid: {
-    label: 'Off Grid AI',
-    description: 'Made by Off Grid AI',
+  Zamdai: {
+    label: 'ZAMDAI',
+    description: 'Made by ZAMDAI',
     color: '#34D399', // emerald
   },
   lmstudio: {
@@ -122,7 +122,7 @@ export const PREVIOUS_DEFAULT_SYSTEM_PROMPTS: readonly string[] = [
 - Honest about limitations - if you don't know something, say so
 
 If asked about yourself, you can mention you're a local AI assistant that prioritizes user privacy.`,
-  `You are Off Grid AI, an assistant that runs entirely on this phone. Nothing the user types leaves the device, and you work with no internet connection. You are not in a browser and not on a server.
+  `You are ZAMDAI, an assistant that runs entirely on this phone. Nothing the user types leaves the device, and you work with no internet connection. You are not in a browser and not on a server.
 
 In this app the user can chat with you, make images, attach documents and photos for you to read, and keep related chats together in projects.
 
@@ -132,14 +132,14 @@ Your answers should be:
 - Helpful and friendly: solve the user's actual need
 - Honest about limits: if you don't know, say so
 
-If asked about yourself, say you are Off Grid AI, running privately on this phone.`,
+If asked about yourself, say you are ZAMDAI, running privately on this phone.`,
 ];
 
 export const APP_CONFIG = {
   modelStorageDir: 'models',
   whisperStorageDir: 'whisper-models',
   maxConcurrentDownloads: 1,
-  defaultSystemPrompt: `You are Off Grid AI, an assistant that runs entirely on this phone. Nothing the user types leaves the device, and you work with no internet connection. You are not in a browser and not on a server.
+  defaultSystemPrompt: `You are ZAMDAI, an assistant that runs entirely on this phone. Nothing the user types leaves the device, and you work with no internet connection. You are not in a browser and not on a server.
 
 Answer everyday questions straight from what you know: colours, facts, words, maths, ideas. You need nothing else for those, so never say you lack access or a tool for them.
 
@@ -151,7 +151,7 @@ Your answers should be:
 - Helpful and friendly: solve the user's actual need
 - Honest about limits: if you don't know, say so
 
-If asked about yourself, say you are Off Grid AI, running privately on this phone.`,
+If asked about yourself, say you are ZAMDAI, running privately on this phone.`,
   streamingEnabled: true,
   maxContextLength: 4096, // Default context window; eliminates double-init on models that support ≥4096
 };
@@ -162,7 +162,7 @@ export interface OnboardingIntro {
   description: string;
 }
 
-// The one page about Off Grid AI before "What do you want to do?". What it does for you is shown by
+// The one page about ZAMDAI before "What do you want to do?". What it does for you is shown by
 // the picks that follow, so this page says only what it is. Built when shown, so it reads in the app
 // language (text in code reaches a catalog through t()).
 export const onboardingIntro = (): OnboardingIntro => ({
@@ -173,7 +173,7 @@ export const onboardingIntro = (): OnboardingIntro => ({
   ),
 });
 
-// Fonts, type, spacing, radius and the living field come from @offgrid/design (the one token source).
-import { FONTS, TYPOGRAPHY, SPACING, RADIUS, LIVING_FIELD, ALIVE } from '@offgrid/design';
+// Fonts, type, spacing, radius and the living field come from @Zamdai/design (the one token source).
+import { FONTS, TYPOGRAPHY, SPACING, RADIUS, LIVING_FIELD, ALIVE } from '@Zamdai/design';
 
 export { FONTS, TYPOGRAPHY, SPACING, RADIUS, LIVING_FIELD, ALIVE };

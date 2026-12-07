@@ -1,4 +1,4 @@
-import { VIDEO_SETTING_KEYS, acceptsVideoSetting } from '@offgrid/models';
+import { VIDEO_SETTING_KEYS, acceptsVideoSetting } from '@Zamdai/models';
 import { callHook, HOOKS } from '../../bootstrap/hookRegistry';
 import {
   KNOWLEDGE_DOCUMENT_ENTITY,
@@ -17,7 +17,7 @@ import {
   isRuntimeOnlyMessage,
   type SharedFileDescriptor,
   type WritingLearned,
-} from '@offgrid/sync';
+} from '@Zamdai/sync';
 import type { Conversation, Message, Project } from '../../types';
 import type { KnowledgeDocumentSnapshot } from './knowledgeDocument';
 import { serializeMessageContext } from './messageContext';

@@ -143,7 +143,7 @@ const createBubbleStyles = (colors: ThemeColors, _shadows: ThemeShadows) => ({
   },
   bubble: {
     maxWidth: MESSAGE_MAX_WIDTH,
-    borderRadius: 8,
+    borderRadius: 20,
     paddingHorizontal: SPACING.lg,
     paddingVertical: SPACING.md,
   },
@@ -176,7 +176,7 @@ const createBubbleStyles = (colors: ThemeColors, _shadows: ThemeShadows) => ({
     marginBottom: 8,
   },
   attachmentWrapper: {
-    borderRadius: 12,
+    borderRadius: 18,
     overflow: 'hidden' as const,
   },
   documentBadge: {
@@ -185,14 +185,14 @@ const createBubbleStyles = (colors: ThemeColors, _shadows: ThemeShadows) => ({
     gap: 6,
     paddingHorizontal: 10,
     paddingVertical: 6,
-    borderRadius: 8,
+    borderRadius: 14,
   },
   audioBadge: {
     flexDirection: 'column' as const,
     gap: SPACING.xs,
     paddingHorizontal: SPACING.sm,
     paddingVertical: SPACING.xs,
-    borderRadius: 8,
+    borderRadius: 14,
     maxWidth: 260,
   },
   audioBadgeHeader: {
@@ -233,7 +233,7 @@ const createBubbleStyles = (colors: ThemeColors, _shadows: ThemeShadows) => ({
     // left a band of empty bubble beside every image, and cropped anything that was not square.
     // The ratio comes from the attachment, because only it knows its shape.
     width: '100%' as const,
-    borderRadius: 12,
+    borderRadius: 18,
   },
 });
 

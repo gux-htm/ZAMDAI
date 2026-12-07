@@ -5,10 +5,10 @@ import {
   type SyncedToolArtifact,
   type SyncedMessageTurnInput,
   type SyncedMessageTurnProjection,
-} from '@offgrid/sync';
+} from '@Zamdai/sync';
 import type { Message } from '../../types';
 
-const RETRIEVAL_TOOL_ARTIFACT_ID = 'offgrid:retrieval-sources';
+const RETRIEVAL_TOOL_ARTIFACT_ID = 'Zamdai:retrieval-sources';
 
 /** Feed durable retrieval evidence into the existing tool-result accordion. */
 export function retrievalToolArtifact(

@@ -1,7 +1,7 @@
 /**
  * Qwen3-ASR on the phone: the shared catalog's phone-sized entry, seen as a transcription model.
  *
- * The catalog (@offgrid/models) is the single source of the model's files, sizes and checksums.
+ * The catalog (@Zamdai/models) is the single source of the model's files, sizes and checksums.
  * This module only maps that entry into the shape the transcription screens list, and says where
  * its two files live on disk and whether this phone may offer it.
  */
@@ -12,7 +12,7 @@ import {
   transcriptionEngineOf,
   type MobileWhisperCatalogModel,
   type ModelEntry,
-} from '@offgrid/models';
+} from '@Zamdai/models';
 import { engineLoadsCatalogModel } from './llamaEngineSupport';
 import { loadsOnPhone } from './devicePicks';
 

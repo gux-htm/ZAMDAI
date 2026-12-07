@@ -1,12 +1,12 @@
 /**
  * "What it does for you", opened from the info button on Home. Two tabs:
  *
- * - Ask: ask anything about Off Grid AI, answered by the chat model on this phone from the same
+ * - Ask: ask anything about ZAMDAI, answered by the chat model on this phone from the same
  *   facts the page shows; answers carry pictures of what they name. Before anything is asked,
  *   starter questions and a first look.
  * - Features: everything, grouped, one tap from its own page.
  *
- * The words come from @offgrid/models, so this page and the desktop's guide never disagree.
+ * The words come from @Zamdai/models, so this page and the desktop's guide never disagree.
  */
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Platform, Text, TextInput, View } from 'react-native';
@@ -36,7 +36,7 @@ import {
   guideGrounding,
   guideStarterAnswer,
   guideTurnsToSend,
-} from '@offgrid/models';
+} from '@Zamdai/models';
 import { AliveScreen } from '../../components/AliveScreen';
 import { ScreenHeader } from '../../components/ScreenHeader';
 import { UnderlineTabs } from '../../components/UnderlineTabs';
@@ -249,7 +249,7 @@ const AskPane: React.FC<{
       >
         {turns.length === 0 ? (
           <View style={styles.intro}>
-            <Text style={styles.introTitle}>Ask about Off Grid AI</Text>
+            <Text style={styles.introTitle}>Ask about ZAMDAI</Text>
             <Text style={styles.introBody}>
               What it can do on this phone, your computer or your browser.
               Answered by the chat model on this phone.
@@ -440,7 +440,7 @@ const AskPane: React.FC<{
         <TextInput
           value={draft}
           onChangeText={setDraft}
-          placeholder="Ask anything about Off Grid AI"
+          placeholder="Ask anything about ZAMDAI"
           placeholderTextColor={colors.textMuted}
           style={styles.input}
           returnKeyType="send"

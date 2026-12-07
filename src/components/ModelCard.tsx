@@ -4,7 +4,7 @@ import { View, Text } from 'react-native';
 import { TouchableOpacity } from './Touchable';
 import Icon from 'react-native-vector-icons/Feather';
 import { useThemedStyles, useTheme } from '../theme';
-import { isOffGridHfRepo, isRawModelName, modelDisplayName } from '@offgrid/models';
+import { isZamdaiHfRepo, isRawModelName, modelDisplayName } from '@Zamdai/models';
 import { QUANTIZATION_INFO, CREDIBILITY_LABELS } from '../constants';
 import { ModelFile, DownloadedModel, ModelCredibility } from '../types';
 import { needsVisionRepair } from '../utils/visionRepair';
@@ -104,14 +104,14 @@ function resolveFileSize(file?: ModelFile, downloadedModel?: DownloadedModel) {
   return main + mmProj;
 }
 
-const OFF_GRID_CREDIBILITY: ModelCredibility = { source: 'offgrid', isOfficial: false, isVerifiedQuantizer: false };
+const OFF_GRID_CREDIBILITY: ModelCredibility = { source: 'Zamdai', isOfficial: false, isVerifiedQuantizer: false };
 
-/** A model from Off Grid AI's own org is Off Grid AI's, whatever else is said about it. */
+/** A model from ZAMDAI's own org is ZAMDAI's, whatever else is said about it. */
 function resolveCredibility(
   model: { id: string; credibility?: ModelCredibility },
   downloadedModel?: DownloadedModel,
 ) {
-  if (isOffGridHfRepo(model.id)) return OFF_GRID_CREDIBILITY;
+  if (isZamdaiHfRepo(model.id)) return OFF_GRID_CREDIBILITY;
   return model.credibility ?? downloadedModel?.credibility;
 }
 

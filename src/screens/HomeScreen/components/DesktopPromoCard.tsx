@@ -12,7 +12,7 @@ import { withUtm } from '../../../utils/utm';
 const DESKTOP_URL = withUtm(OFF_GRID_DESKTOP_URL, 'home-promo');
 
 /**
- * Off Grid AI Desktop promo card on Home — announces the desktop app is live.
+ * ZAMDAI Desktop promo card on Home — announces the desktop app is live.
  * Owns its own copied-link state so the parent screen stays simple. Tapping the
  * card opens the download page; the X dismisses it (persisted in appStore);
  * "Copy link" copies the URL for sharing (people see this on a phone but install
@@ -42,7 +42,7 @@ export const DesktopPromoCard: React.FC = () => {
     >
       <View style={styles.desktopCardHeader}>
         <Icon name="monitor" size={18} color={colors.primary} />
-        <Text style={styles.desktopCardTitle}>Off Grid AI Desktop</Text>
+        <Text style={styles.desktopCardTitle}>ZAMDAI Desktop</Text>
         <View style={styles.desktopBadge}>
           <Text style={styles.desktopBadgeText}>Live</Text>
         </View>

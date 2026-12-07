@@ -1,6 +1,6 @@
 /**
  * Native implementations of the MCP OAuth adapter seams defined in
- * `@offgrid/pro` (pro/mcp/oauth/adapters.ts). The pro package keeps the OAuth
+ * `@Zamdai/pro` (pro/mcp/oauth/adapters.ts). The pro package keeps the OAuth
  * protocol logic pure-TS; this app-side module supplies the three things JS
  * can't do, backed by installed native libraries:
  *
@@ -20,7 +20,7 @@ import InAppBrowser from 'react-native-inappbrowser-reborn';
 import * as Keychain from 'react-native-keychain';
 
 /** Must match the scheme registered in Info.plist / AndroidManifest. */
-export const MCP_OAUTH_REDIRECT_URI = 'offgrid://oauth/callback';
+export const MCP_OAUTH_REDIRECT_URI = 'Zamdai://oauth/callback';
 
 const browser = {
   async authorize(authUrl: string, redirectScheme: string): Promise<string> {
@@ -62,11 +62,11 @@ const cryptoAdapter = {
   },
 };
 
-/** Structural match for `@offgrid/pro`'s OAuthAdapters; passed to configureOAuthAdapters. */
+/** Structural match for `@Zamdai/pro`'s OAuthAdapters; passed to configureOAuthAdapters. */
 export const mcpOAuthNativeAdapters = {
   browser,
   storage,
   crypto: cryptoAdapter,
   redirectUri: MCP_OAUTH_REDIRECT_URI,
-  clientName: 'Off Grid AI',
+  clientName: 'ZAMDAI',
 };

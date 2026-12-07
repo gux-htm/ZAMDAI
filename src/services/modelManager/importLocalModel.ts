@@ -1,4 +1,4 @@
-import { isDraftModelFile, isMtpHeadFile } from '@offgrid/models';
+import { isDraftModelFile, isMtpHeadFile } from '@Zamdai/models';
 import RNFS from 'react-native-fs';
 import { statFile } from '../../utils/fileStat';
 import {

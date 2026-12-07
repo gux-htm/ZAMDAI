@@ -1,4 +1,4 @@
-import { baseModelKey, type ModelEntry } from '@offgrid/models';
+import { baseModelKey, type ModelEntry } from '@Zamdai/models';
 import { runningLlamaBuild } from './enginePacks/running';
 
 /** The llama.cpp build this app's engine runs (an Android engine pack's, else llama.rn's bundled one),

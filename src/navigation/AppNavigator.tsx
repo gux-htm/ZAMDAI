@@ -1,4 +1,4 @@
-import { t } from '@offgrid/i18n';
+import { t } from '@Zamdai/i18n';
 import { OnboardingGroupsScreen } from '../screens/OnboardingPicks/OnboardingGroupsScreen';
 import { OnboardingFeaturesScreen } from '../screens/OnboardingPicks/OnboardingFeaturesScreen';
 import { OnboardingGuideScreen } from '../screens/OnboardingPicks/OnboardingGuideScreen';

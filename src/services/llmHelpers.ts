@@ -1,5 +1,5 @@
 import { initLlama, LlamaContext } from 'llama.rn';
-import { REASONING_BUDGET_AUTO, thinkingBudgetPayload, MOBILE_BACKEND_ROWS, MOBILE_MTP_DRAFT_TOKENS, mobileUseMmap, type MobileBackend } from '@offgrid/models';
+import { REASONING_BUDGET_AUTO, thinkingBudgetPayload, MOBILE_BACKEND_ROWS, MOBILE_MTP_DRAFT_TOKENS, mobileUseMmap, type MobileBackend } from '@Zamdai/models';
 import RNFS from 'react-native-fs';
 import { Platform } from 'react-native';
 import { APP_CONFIG } from '../constants';
@@ -348,7 +348,7 @@ export function buildThinkingCompletionParams(enableThinking: boolean, isGemma4:
   // and resolveToolCalls only fall back to our hand-parser when the native fields are empty, so
   // native wins when it works and the hand-parser is a pure fallback. (Non-Gemma reasoning models
   // keep the known-good 'deepseek' path.)
-  // The thinking-budget rule (and the llama.rn wire fragment) is the shared @offgrid/models
+  // The thinking-budget rule (and the llama.rn wire fragment) is the shared @Zamdai/models
   // contract - desktop applies the same rule as reasoning_budget_tokens on llama-server. At the
   // budget the engine closes the thinking block and the answer still streams.
   return { enable_thinking: true, reasoning_format: isGemma4 ? 'auto' : 'deepseek', ...thinkingBudgetPayload(true, reasoningBudget ?? REASONING_BUDGET_AUTO) };

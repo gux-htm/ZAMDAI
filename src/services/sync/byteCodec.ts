@@ -1,4 +1,4 @@
-// Byte codec injected into @offgrid/sync's RN TCP adapter (RnTcpTransport). The package stays
+// Byte codec injected into @Zamdai/sync's RN TCP adapter (RnTcpTransport). The package stays
 // platform-agnostic and never imports react-native / Buffer; the host provides this conversion.
 //
 // react-native-tcp-socket hands socket 'data' as a Buffer, but on some Android builds it arrives as

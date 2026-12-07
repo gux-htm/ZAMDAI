@@ -18,7 +18,7 @@ import logger from '../utils/logger';
 
 type Listener = (denied: boolean) => void;
 
-const DENIED_STORAGE_KEY = '@offgrid/mic-permission-refused';
+const DENIED_STORAGE_KEY = '@Zamdai/mic-permission-refused';
 let deniedByRequest = false;
 const listeners = new Set<Listener>();
 

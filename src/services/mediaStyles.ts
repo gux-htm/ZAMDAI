@@ -1,8 +1,8 @@
-import { IMAGE_STYLES, VIDEO_STYLES, type MediaStyle, type MediaStyleKind } from '@offgrid/models';
+import { IMAGE_STYLES, VIDEO_STYLES, type MediaStyle, type MediaStyleKind } from '@Zamdai/models';
 import type { ImageSourcePropType } from 'react-native';
 
 /**
- * The phone's side of the shared styles (@offgrid/models): the preview each style shows. The names,
+ * The phone's side of the shared styles (@Zamdai/models): the preview each style shows. The names,
  * the words a style adds and their order come from the shared lists, the same ones Desktop shows.
  */
 const PREVIEWS: Record<MediaStyleKind, Record<string, ImageSourcePropType>> = {

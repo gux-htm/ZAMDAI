@@ -11,7 +11,7 @@ import {
   partsFor,
   tierOf,
   togglePartPick,
-} from '@offgrid/features';
+} from '@Zamdai/features';
 import { AliveScreen } from '../../components/AliveScreen';
 import { Button } from '../../components/Button';
 import { ScreenHeader } from '../../components/ScreenHeader';

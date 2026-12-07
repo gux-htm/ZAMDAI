@@ -1,8 +1,8 @@
 import React from 'react';
 import { Text, View } from 'react-native';
 import Icon from 'react-native-vector-icons/Feather';
-import { t } from '@offgrid/i18n';
-import { FEATURE_SWITCHES, type SwitchableFeature } from '@offgrid/features';
+import { t } from '@Zamdai/i18n';
+import { FEATURE_SWITCHES, type SwitchableFeature } from '@Zamdai/features';
 import { AppSwitch } from '../components/AppSwitch';
 import { AnimatedEntry } from '../components/AnimatedEntry';
 import { SectionLabel } from '../components/SectionLabel';

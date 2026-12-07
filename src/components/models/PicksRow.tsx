@@ -3,12 +3,12 @@ import { View, Text } from 'react-native';
 import Icon from 'react-native-vector-icons/Feather';
 import { useTheme, useThemedStyles } from '../../theme';
 import type { ThemeColors, ThemeShadows } from '../../theme';
-import { formatFileSize } from '@offgrid/models';
+import { formatFileSize } from '@Zamdai/models';
 import { TYPOGRAPHY, SPACING } from '../../constants';
 import { AnimatedPressable } from '../AnimatedPressable';
 import type { PickSlot } from '../../services/devicePicks';
 import { cardSurface } from '../../theme/surface';
-import { MadeByOffGrid } from '../ModelCardContent';
+import { MadeByZamdai } from '../ModelCardContent';
 
 /**
  * Fast, Balanced and Best for this phone, at the top of a models tab: three tiles side by side.
@@ -34,8 +34,8 @@ export interface PickItem {
   name: string;
   sizeBytes: number;
   state: PickState;
-  /** Off Grid AI built these files: its mark sits beside the size, as on the model cards. */
-  madeByOffGrid?: boolean;
+  /** ZAMDAI built these files: its mark sits beside the size, as on the model cards. */
+  madeByZamdai?: boolean;
 }
 
 export const PicksRow: React.FC<{ items: PickItem[]; testID?: string }> = ({ items, testID = 'device-picks' }) => {
@@ -75,7 +75,7 @@ const PickCard: React.FC<{ item: PickItem }> = ({ item }) => {
       <Text style={styles.name} numberOfLines={2}>{item.name}</Text>
       <View style={styles.footer}>
         <View style={styles.meta}>
-          {item.madeByOffGrid && <MadeByOffGrid />}
+          {item.madeByZamdai && <MadeByZamdai />}
           <Text style={styles.size}>{formatFileSize(item.sizeBytes)}</Text>
         </View>
         {action}

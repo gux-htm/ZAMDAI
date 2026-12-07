@@ -1,4 +1,4 @@
-import { modelReadiness } from '@offgrid/features';
+import { modelReadiness } from '@Zamdai/features';
 import { ReadinessCard } from '../../components/ReadinessLine';
 import { useReadinessAction } from '../../hooks/useReadinessAction';
 import { useSlot, SLOTS } from '../../bootstrap/slotRegistry';

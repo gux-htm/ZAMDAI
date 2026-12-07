@@ -9,7 +9,7 @@ import { getBundleId, getInstallerPackageName } from 'react-native-device-info';
  * known store (a website download, adb) keeps the Play listing.
  */
 
-/** This build's own package: co.getoffgridai from Google Play, ai.offgridmobile from every other store. */
+/** This build's own package: co.getZamdaiai from Google Play, ai.Zamdaimobile from every other store. */
 const PACKAGE = getBundleId();
 
 export type RatingStoreId = 'app_store' | 'play' | 'galaxy' | 'appgallery' | 'xiaomi';

@@ -15,7 +15,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { DownloadParams } from './backgroundDownloadTypes';
 import logger from '../utils/logger';
 
-const QUEUED_DOWNLOADS_KEY = '@offgrid/queued_downloads';
+const QUEUED_DOWNLOADS_KEY = '@Zamdai/queued_downloads';
 
 /** The serializable projection of one queued start — JUST its DownloadParams (never the
  *  promise/resolve/reject, which are runtime-only and cannot survive a process restart). */

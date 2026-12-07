@@ -29,7 +29,7 @@ interface GatewayLiveModel {
   reasoningMandatory: boolean;
 }
 
-export interface OffGridDesktopModelState {
+export interface ZamdaiDesktopModelState {
   catalog: RemoteModelCatalog;
   active: RemoteMediaModelIds;
   textModels: RemoteModel[];
@@ -254,10 +254,10 @@ function textModels(
 }
 
 /** Detect and read the complete installed-model contract exposed by Off Grid Desktop. */
-export async function readOffGridDesktopModelState(
+export async function readZamdaiDesktopModelState(
   server: Pick<RemoteServer, 'id' | 'endpoint' | 'apiKey'>,
   signal?: AbortSignal,
-): Promise<OffGridDesktopModelState | null> {
+): Promise<ZamdaiDesktopModelState | null> {
   try {
     const [catalogResponse, installedResponse, activeResponse, liveResponse] =
       await Promise.all([
@@ -298,12 +298,12 @@ export async function readOffGridDesktopModelState(
  * Activate one installed Desktop model, then confirm Desktop reports that exact selection.
  * Loading a large model takes as long as it takes, so there is no deadline: `signal` is how the person stops it.
  */
-export async function activateOffGridDesktopModel(
+export async function activateZamdaiDesktopModel(
   server: RemoteServer,
   category: RemoteModelCategory,
   modelId: string,
   signal?: AbortSignal,
-): Promise<OffGridDesktopModelState> {
+): Promise<ZamdaiDesktopModelState> {
   const response = await gatewayFetch(server, '/v1/models/activate', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -314,8 +314,8 @@ export async function activateOffGridDesktopModel(
   if (response.status === 401) {
     throw new Error(
       server.apiKey
-        ? 'Desktop did not accept this API key. Copy a current one from Off Grid AI Desktop, Gateway, API keys, and paste it in Remote servers, Edit.'
-        : 'Desktop asks for an API key. Copy one from Off Grid AI Desktop, Gateway, API keys, and paste it in Remote servers, Edit.',
+        ? 'Desktop did not accept this API key. Copy a current one from ZAMDAI Desktop, Gateway, API keys, and paste it in Remote servers, Edit.'
+        : 'Desktop asks for an API key. Copy one from ZAMDAI Desktop, Gateway, API keys, and paste it in Remote servers, Edit.',
     );
   }
   if (!response.ok || result?.success !== true) {
@@ -325,7 +325,7 @@ export async function activateOffGridDesktopModel(
         : 'Desktop could not activate this model.',
     );
   }
-  const refreshed = await readOffGridDesktopModelState(server, signal);
+  const refreshed = await readZamdaiDesktopModelState(server, signal);
   if (!refreshed || refreshed.active[category] !== modelId) {
     throw new Error('Desktop did not confirm the selected model.');
   }
@@ -333,7 +333,7 @@ export async function activateOffGridDesktopModel(
 }
 
 /** How a download on the Desktop is going, as its gateway reports it. */
-export interface OffGridDesktopDownload {
+export interface ZamdaiDesktopDownload {
   status: 'idle' | 'queued' | 'downloading' | 'completed' | 'failed' | 'cancelled';
   percent: number;
   downloadedBytes?: number;
@@ -347,15 +347,15 @@ function gatewayError(server: Pick<RemoteServer, 'apiKey'>, status: number, fall
   if (status === 401) {
     return new Error(
       server.apiKey
-        ? 'Desktop did not accept this API key. Copy a current one from Off Grid AI Desktop, Gateway, API keys, and paste it in Remote servers, Edit.'
-        : 'Desktop asks for an API key. Copy one from Off Grid AI Desktop, Gateway, API keys, and paste it in Remote servers, Edit.',
+        ? 'Desktop did not accept this API key. Copy a current one from ZAMDAI Desktop, Gateway, API keys, and paste it in Remote servers, Edit.'
+        : 'Desktop asks for an API key. Copy one from ZAMDAI Desktop, Gateway, API keys, and paste it in Remote servers, Edit.',
     );
   }
   return new Error(typeof body?.error === 'string' ? body.error : fallback);
 }
 
 /** Start downloading one catalog model on the Desktop. Desktop resolves its weights and companion files. */
-export async function startOffGridDesktopDownload(server: RemoteServer, modelId: string, signal?: AbortSignal): Promise<void> {
+export async function startZamdaiDesktopDownload(server: RemoteServer, modelId: string, signal?: AbortSignal): Promise<void> {
   const response = await gatewayFetch(server, '/v1/models/pull', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -368,7 +368,7 @@ export async function startOffGridDesktopDownload(server: RemoteServer, modelId:
 }
 
 /** Read how a Desktop download is going. */
-export async function readOffGridDesktopDownload(server: RemoteServer, modelId: string, signal?: AbortSignal): Promise<OffGridDesktopDownload> {
+export async function readZamdaiDesktopDownload(server: RemoteServer, modelId: string, signal?: AbortSignal): Promise<ZamdaiDesktopDownload> {
   const response = await gatewayFetch(server, `/v1/models/pull/status?id=${encodeURIComponent(modelId)}`, { signal });
   const body = record(await response.json().catch(() => null));
   if (!response.ok || !body) {
@@ -379,7 +379,7 @@ export async function readOffGridDesktopDownload(server: RemoteServer, modelId: 
   return {
     status: (['queued', 'downloading', 'completed', 'failed', 'cancelled'].includes(status)
       ? status
-      : 'idle') as OffGridDesktopDownload['status'],
+      : 'idle') as ZamdaiDesktopDownload['status'],
     percent: Math.max(0, Math.min(100, number(body.percent) ?? 0)),
     downloadedBytes: number(body.downloadedBytes),
     totalBytes: number(body.totalBytes),
@@ -389,7 +389,7 @@ export async function readOffGridDesktopDownload(server: RemoteServer, modelId: 
 }
 
 /** What the Desktop can take: its memory (absent on an older Desktop) and the catalog ids installed there. */
-export interface OffGridDesktopRoom {
+export interface ZamdaiDesktopRoom {
   memoryGb?: number;
   installed: string[];
   /** What a download would still fetch, by catalog id, where another model already brought some files (a shared encoder or VAE). */
@@ -397,7 +397,7 @@ export interface OffGridDesktopRoom {
 }
 
 /** Read the Desktop's memory and installed models, as its Models screen judges them. */
-export async function readOffGridDesktopRoom(server: RemoteServer, signal?: AbortSignal): Promise<OffGridDesktopRoom> {
+export async function readZamdaiDesktopRoom(server: RemoteServer, signal?: AbortSignal): Promise<ZamdaiDesktopRoom> {
   const [catalogResponse, installedResponse] = await Promise.all([
     gatewayFetch(server, '/v1/models/catalog', { signal }),
     gatewayFetch(server, '/v1/models/installed', { signal }),

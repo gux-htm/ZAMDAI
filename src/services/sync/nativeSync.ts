@@ -1,13 +1,13 @@
-// The ONE module that binds @offgrid/sync to React Native's real native networking. It injects
+// The ONE module that binds @Zamdai/sync to React Native's real native networking. It injects
 // react-native-tcp-socket (transport) and react-native-zeroconf (mDNS) into the package's adapters
 // via the tested buildSyncEngine / buildDiscovery factories, and owns start/stop sequencing. Kept
 // deliberately thin: all logic worth testing lives in the factories (unit-tested off-device) and in
-// @offgrid/sync itself; this file is the app-level wiring that can only run on a device.
+// @Zamdai/sync itself; this file is the app-level wiring that can only run on a device.
 import { Platform } from 'react-native';
 import TcpSocket from 'react-native-tcp-socket';
 import Zeroconf from 'react-native-zeroconf';
 import {
-  OFFGRID_SYNC_PORT,
+  Zamdai_SYNC_PORT,
   type DeviceInfo,
   type DiscoveryScanSnapshot,
   type DiscoveredDevice,
@@ -22,9 +22,9 @@ import {
   type SyncEngineOptions,
   type PeerLink,
   type PeerLinkEvent,
-} from '@offgrid/sync';
-import type { RnTcpModule } from '@offgrid/sync/rn';
-import type { RnZeroconf } from '@offgrid/sync/rn-discovery';
+} from '@Zamdai/sync';
+import type { RnTcpModule } from '@Zamdai/sync/rn';
+import type { RnZeroconf } from '@Zamdai/sync/rn-discovery';
 import { buildSyncEngine } from './engine';
 import { buildDiscovery } from './discovery';
 import { IosProximityAdapter } from './nativeProximity';
@@ -128,7 +128,7 @@ export interface NativeSync {
 }
 
 const DEFAULT_SYNC_NETWORK = {
-  port: OFFGRID_SYNC_PORT,
+  port: Zamdai_SYNC_PORT,
   browsing: true,
 } as const;
 

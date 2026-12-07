@@ -1,6 +1,6 @@
 /**
- * The way to another Off Grid AI app from this phone: the desktop app or the browser extension.
- * The label and the address are the shared rule's (productAction in @offgrid/features); this only
+ * The way to another ZAMDAI app from this phone: the desktop app or the browser extension.
+ * The label and the address are the shared rule's (productAction in @Zamdai/features); this only
  * says what the phone knows (is a desktop paired) and does the tap.
  *
  * A paired desktop reads "Open …" and goes to this phone's Computers screen. The extension installs
@@ -10,8 +10,8 @@ import { useCallback } from 'react';
 import { Alert, Linking } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
-import { t } from '@offgrid/i18n';
-import { extensionStores, productAction, type OtherProduct } from '@offgrid/features';
+import { t } from '@Zamdai/i18n';
+import { extensionStores, productAction, type OtherProduct } from '@Zamdai/features';
 import type { RootStackParamList } from '../navigation/types';
 import { useRemoteServerStore } from '../stores';
 import { pairedComputer } from '../services/pairedComputerSearch';

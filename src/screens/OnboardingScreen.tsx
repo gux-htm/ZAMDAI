@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 import { View, Text, Image, Linking } from 'react-native';
 import { TouchableOpacity } from '../components/Touchable';
 import Icon from 'react-native-vector-icons/Feather';
-import { activeLocale, t } from '@offgrid/i18n';
+import { activeLocale, t } from '@Zamdai/i18n';
 import ReanimatedAnimated, {
   useSharedValue,
   useAnimatedStyle,
@@ -147,7 +147,7 @@ export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
   const { wide, portrait } = useWideLayout();
   const stacked = wide && portrait;
 
-  // One page about Off Grid AI, then the picks: what you want to do, which ones, how it works, then
+  // One page about ZAMDAI, then the picks: what you want to do, which ones, how it works, then
   // setup. Onboarding counts as done once the picks are finished or skipped there.
   const getStarted = () => {
     navigation.replace('OnboardingGroups');

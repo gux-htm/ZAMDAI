@@ -19,8 +19,8 @@ export type OversizedReader = (key: string) => Promise<string | null>;
 
 // v1: `<name>::chunk:<i>`, rewritten in place. v2: each save writes its parts under its own generation,
 // `<name>::chunk:<gen>:<i>`, and only then points the manifest at them.
-const MANIFEST_V1 = 'offgrid-chunked:v1:';
-const MANIFEST_V2 = 'offgrid-chunked:v2:';
+const MANIFEST_V1 = 'Zamdai-chunked:v1:';
+const MANIFEST_V2 = 'Zamdai-chunked:v2:';
 // Android reads each AsyncStorage row through a ~2 MB cursor window. SQLite stores text as UTF-8, at
 // most 3 bytes per UTF-16 unit, so 256K units stay under 1 MB.
 const CHUNK_UNITS = 256 * 1024;

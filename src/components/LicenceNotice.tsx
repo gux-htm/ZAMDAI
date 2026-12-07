@@ -1,12 +1,12 @@
 /**
  * Why Pro is not on here, and the way back: the shared licence-state line (licenceLine in
- * @offgrid/features, the same one the desktop and the extension draw). This passes the facts the
+ * @Zamdai/features, the same one the desktop and the extension draw). This passes the facts the
  * phone holds and draws the line with its buttons; it shows nothing when Pro is on or was never here.
  */
 import React from 'react';
 import { Text, View } from 'react-native';
-import { t } from '@offgrid/i18n';
-import { LICENCE_ACTION_LABEL, licenceLine, type LicenceAction } from '@offgrid/features';
+import { t } from '@Zamdai/i18n';
+import { LICENCE_ACTION_LABEL, licenceLine, type LicenceAction } from '@Zamdai/features';
 import { Button } from './Button';
 import { useAppStore } from '../stores';
 import { selectHasProAccess } from '../stores/proAccessSlice';

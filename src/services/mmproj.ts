@@ -11,9 +11,9 @@
  * match. QUANTIZATION does NOT matter — one projector serves every quant of its model — so it is normalized
  * out. Strict by design: a near-name projector (E4B for an E2B model) is the wrong architecture and makes
  * initMultimodal fail, so a non-belonging projector is refused (never "closest"/"only one").
- * The identity rule and the download-time choice are shared with the desktop (@offgrid/models).
+ * The identity rule and the download-time choice are shared with the desktop (@Zamdai/models).
  */
-import { modelIdentityStem, projectorsFor } from '@offgrid/models';
+import { modelIdentityStem, projectorsFor } from '@Zamdai/models';
 
 /** Is this filename a multimodal projector (mmproj) rather than a model weights file? */
 export function isMMProjFile(fileName: string): boolean {
@@ -64,7 +64,7 @@ export function pickMmProjForDownload(
   modelFileName: string,
   candidateNames: string[]
 ): string | undefined {
-  // The rule lives in @offgrid/models (projectorsFor): the exact name+variant match, else the repo's
+  // The rule lives in @Zamdai/models (projectorsFor): the exact name+variant match, else the repo's
   // generic projectors, never another model's. Among generic ones, F16 (not BF16) is preferred.
   const candidates = projectorsFor(modelFileName, candidateNames.map(rfilename => ({ rfilename })));
   if (candidates.length === 0) return undefined;

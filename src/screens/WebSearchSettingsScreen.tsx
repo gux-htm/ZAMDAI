@@ -13,7 +13,7 @@ import {
   type WebSearchProviderId,
   type WebSearchSettings,
   type WebSearchTestResult,
-} from '@offgrid/models';
+} from '@Zamdai/models';
 import { AliveScreen } from '../components/AliveScreen';
 import { ScreenHeader } from '../components/ScreenHeader';
 import { TouchableOpacity } from '../components/Touchable';

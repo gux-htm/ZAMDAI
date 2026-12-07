@@ -20,7 +20,7 @@ import { analyticsBuildAllowed, createAnalyticsClient, sendOneEvent, type Analyt
 import { scrubExceptionProperties } from './scrub';
 import { markForeground, markStageEnded, markStageStarted, takeUncleanExit } from './uncleanExit';
 import { maybePromptAfterFailure, maybePromptAfterFirstChat } from './consentPrompt';
-import type { BoostPromoSurface } from '@offgrid/models';
+import type { BoostPromoSurface } from '@Zamdai/models';
 import { SessionTally, type ScrollBucket, type SummaryCounter } from './sessionTally';
 import { countScribe, setInteractionSink, setScreenSink, type ScribeAct, type ScribeOrigin } from './interactions';
 import {
@@ -85,9 +85,9 @@ export interface ModelFacts {
 }
 
 const CRASH_EVENTS = new Set(['$exception', 'unclean_exit']);
-const SNAPSHOT_DAY_KEY = 'offgrid.analytics.snapshotDay';
-const PENDING_SESSION_KEY = 'offgrid.analytics.pendingSession';
-const FIRST_MESSAGE_KEY = 'offgrid.analytics.firstMessageSent';
+const SNAPSHOT_DAY_KEY = 'Zamdai.analytics.snapshotDay';
+const PENDING_SESSION_KEY = 'Zamdai.analytics.pendingSession';
+const FIRST_MESSAGE_KEY = 'Zamdai.analytics.firstMessageSent';
 /** The open session's counters reach the disk this long after a change, so a crash loses at most this much. */
 const PERSIST_DELAY_MS = 1_000;
 const GB = 1024 * 1024 * 1024;

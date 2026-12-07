@@ -98,7 +98,7 @@ const createModelCardStyles = (colors: ThemeColors, shadows: ThemeShadows) => ({
   modelCard: {
     flex: 1,
     backgroundColor: colors.surface,
-    borderRadius: 12,
+    borderRadius: 18,
     padding: SPACING.lg,
     ...shadows.small,
   },
@@ -126,7 +126,7 @@ const createModelCardStyles = (colors: ThemeColors, shadows: ThemeShadows) => ({
   },
   remoteBadge: {
     backgroundColor: colors.surfaceLight,
-    borderRadius: 4,
+    borderRadius: 8,
     paddingHorizontal: SPACING.xs,
     paddingVertical: 2,
   },
@@ -151,7 +151,7 @@ const createModelCardStyles = (colors: ThemeColors, shadows: ThemeShadows) => ({
     gap: SPACING.sm,
     paddingVertical: SPACING.md,
     marginBottom: SPACING.lg,
-    borderRadius: 12,
+    borderRadius: 18,
     borderWidth: 1,
     borderColor: colors.border,
     backgroundColor: colors.surface,
@@ -185,7 +185,7 @@ const createSectionStyles = (colors: ThemeColors, shadows: ThemeShadows) => ({
   },
   desktopCard: {
     backgroundColor: colors.surface,
-    borderRadius: 12,
+    borderRadius: 18,
     padding: SPACING.md,
     marginBottom: SPACING.md,
     borderWidth: 1,
@@ -207,7 +207,7 @@ const createSectionStyles = (colors: ThemeColors, shadows: ThemeShadows) => ({
   desktopBadge: {
     borderWidth: 1,
     borderColor: colors.primary,
-    borderRadius: 4,
+    borderRadius: 8,
     paddingHorizontal: SPACING.sm,
     paddingVertical: 1,
   },
@@ -312,7 +312,7 @@ const createSectionStyles = (colors: ThemeColors, shadows: ThemeShadows) => ({
   statsRow: {
     flexDirection: 'row' as const,
     backgroundColor: colors.surface,
-    borderRadius: 12,
+    borderRadius: 18,
     padding: SPACING.lg,
     ...shadows.small,
   },
@@ -343,8 +343,8 @@ const createPickerStyles = (colors: ThemeColors) => ({
   },
   modalContent: {
     backgroundColor: colors.background,
-    borderTopLeftRadius: 20,
-    borderTopRightRadius: 20,
+    borderTopLeftRadius: 24,
+    borderTopRightRadius: 24,
     maxHeight: '70%' as const,
   },
   modalHeader: {
@@ -366,7 +366,7 @@ const createPickerStyles = (colors: ThemeColors) => ({
     flexDirection: 'row' as const,
     alignItems: 'center' as const,
     backgroundColor: colors.surface,
-    borderRadius: 10,
+    borderRadius: 14,
     padding: SPACING.md,
     marginBottom: SPACING.sm,
   },
@@ -403,7 +403,7 @@ const createPickerStyles = (colors: ThemeColors) => ({
     justifyContent: 'center' as const,
     padding: SPACING.md,
     marginBottom: SPACING.md,
-    borderRadius: 10,
+    borderRadius: 14,
     borderWidth: 1,
     borderColor: colors.border,
     gap: SPACING.sm,

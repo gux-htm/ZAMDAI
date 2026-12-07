@@ -1,4 +1,4 @@
-import { taskReferenceFromResult, visibleToolText } from '@offgrid/failures';
+import { taskReferenceFromResult, visibleToolText } from '@Zamdai/failures';
 import { parseModelOutput } from '../../utils/messageContent';
 import type { Message } from '../../types';
 import type { ParsedContent } from './types';

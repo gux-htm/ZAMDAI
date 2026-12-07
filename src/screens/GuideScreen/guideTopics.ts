@@ -1,10 +1,10 @@
 /**
- * The phone's "What it does for you": the shared topic list (@offgrid/models, the same words the
+ * The phone's "What it does for you": the shared topic list (@Zamdai/models, the same words the
  * desktop guide shows) plus what is the phone's own - a Feather icon, a picture when there is a
  * good one, and the screen a topic opens here.
  */
 import type { ImageSourcePropType } from 'react-native';
-import { MOBILE_GUIDE_GROUPS, guideTopicsFor, type GuideTopicFacts } from '@offgrid/models';
+import { MOBILE_GUIDE_GROUPS, guideTopicsFor, type GuideTopicFacts } from '@Zamdai/models';
 
 export interface GuideMedia {
   dark: ImageSourcePropType;

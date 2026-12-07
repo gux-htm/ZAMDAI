@@ -4,7 +4,7 @@
  */
 import { useEffect } from 'react';
 import { useNavigation } from '@react-navigation/native';
-import type { SwitchableFeature } from '@offgrid/features';
+import type { SwitchableFeature } from '@Zamdai/features';
 import { useAppStore } from '../stores/appStore';
 
 /** Whether a feature is on, re-rendering when it is switched. */

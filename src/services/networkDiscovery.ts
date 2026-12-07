@@ -2,11 +2,11 @@
  * LAN LLM Server Discovery
  *
  * Scans the device's local subnet for running LLM servers
- * (Ollama, LM Studio, Off Grid AI Gateway) using their default ports.
+ * (Ollama, LM Studio, ZAMDAI Gateway) using their default ports.
  */
 
 import { getIpAddress, isEmulator } from 'react-native-device-info';
-import { readGatewayComputerId } from '@offgrid/sync';
+import { readGatewayComputerId } from '@Zamdai/sync';
 import { isPrivateIPv4, isIPv6 } from '../utils/network';
 import logger from '../utils/logger';
 
@@ -14,9 +14,9 @@ export interface DiscoveredServer {
   endpoint: string;
   type: 'ollama' | 'lmstudio' | 'gateway';
   name: string;
-  /** Off Grid AI Desktop answered, but it requires an API key before it lists models. */
+  /** ZAMDAI Desktop answered, but it requires an API key before it lists models. */
   needsKey?: boolean;
-  /** The Sync device id an Off Grid AI Desktop names on /health: the same computer at any address. */
+  /** The Sync device id an ZAMDAI Desktop names on /health: the same computer at any address. */
   computerId?: string;
 }
 
@@ -37,16 +37,16 @@ export interface DiscoveryOptions {
 const PROVIDERS = [
   { port: 11434, type: 'ollama' as const,   name: 'Ollama',                probePath: '/api/tags'  },
   { port: 1234,  type: 'lmstudio' as const, name: 'LM Studio',             probePath: '/v1/models' },
-  // Off Grid AI Gateway runs on the user's laptop on the same LAN, so it is
+  // ZAMDAI Gateway runs on the user's laptop on the same LAN, so it is
   // probed across the subnet on its fixed port just like the others.
-  { port: 7878,  type: 'gateway' as const,  name: 'Off Grid AI Gateway',   probePath: '/v1/models' },
+  { port: 7878,  type: 'gateway' as const,  name: 'ZAMDAI Gateway',   probePath: '/v1/models' },
 ];
 
 /**
  * How long a host gets to answer before we call it silent.
  *
  * 500ms was tighter than a real Wi-Fi round trip and the scan reported an empty network while
- * the server was right there: an Off Grid AI Desktop on the same subnet answered /v1/models in
+ * the server was right there: an ZAMDAI Desktop on the same subnet answered /v1/models in
  * 133, 285, 292, 454 and 676ms across five tries from a phone doing nothing else. Half of those
  * lose to a 500ms deadline, and a sweep runs many probes at once, which only stretches them
  * further. A dead address is refused immediately rather than waiting out the deadline, so the
@@ -85,13 +85,13 @@ type ProbeResult =
 
 const NONE: ProbeResult = { kind: 'none' };
 
-/** An Off Grid AI Desktop's /health answer, or undefined when the gateway port is something else. */
-async function readOffGridHealth(base: string): Promise<{ computerId?: string } | undefined> {
+/** An ZAMDAI Desktop's /health answer, or undefined when the gateway port is something else. */
+async function readZamdaiHealth(base: string): Promise<{ computerId?: string } | undefined> {
   const health = await fetchWithDeadline(`${base}/health`);
   if (health?.status !== 200) return undefined;
   try {
     const body = await health.json();
-    if (typeof body?.name !== 'string' || !body.name.startsWith('Off Grid AI')) return undefined;
+    if (typeof body?.name !== 'string' || !body.name.startsWith('ZAMDAI')) return undefined;
     return { computerId: readGatewayComputerId(body) };
   } catch {
     return undefined;
@@ -101,7 +101,7 @@ async function readOffGridHealth(base: string): Promise<{ computerId?: string } 
 /**
  * Probe a single host:port. A 200 on the provider's model path is a server we can use as it is.
  *
- * Off Grid AI Desktop can require an API key, and then /v1/models answers 401 to a phone that has
+ * ZAMDAI Desktop can require an API key, and then /v1/models answers 401 to a phone that has
  * none. Its /health page stays open in that mode, so a 401 on the gateway port is confirmed there:
  * the phone still finds the desktop and asks the person for the key, instead of reporting an empty
  * network. /health also names the computer, so a desktop found at a new address is still known.
@@ -111,10 +111,10 @@ async function probe(ip: string, provider: typeof PROVIDERS[number]): Promise<Pr
   const res = await fetchWithDeadline(`${base}${provider.probePath}`);
   if (res?.status === 200) {
     if (provider.type !== 'gateway') return { kind: 'found' };
-    return { kind: 'found', computerId: (await readOffGridHealth(base))?.computerId };
+    return { kind: 'found', computerId: (await readZamdaiHealth(base))?.computerId };
   }
   if (res?.status !== 401 || provider.type !== 'gateway') return NONE;
-  const health = await readOffGridHealth(base);
+  const health = await readZamdaiHealth(base);
   return health ? { kind: 'needs-key', computerId: health.computerId } : NONE;
 }
 

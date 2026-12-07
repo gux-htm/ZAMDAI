@@ -64,8 +64,8 @@ export interface RemoteServer {
   /** Available models reported by servers that declare a model kind. */
   modelCatalog?: RemoteModelCatalog;
   /** A detected model-management contract. Generic OpenAI-compatible servers leave this unset. */
-  modelManagement?: 'offgrid-desktop-v1';
-  /** An Off Grid AI Desktop's Sync device id: the same computer whatever address it has today. */
+  modelManagement?: 'Zamdai-desktop-v1';
+  /** An ZAMDAI Desktop's Sync device id: the same computer whatever address it has today. */
   computerId?: string;
 }
 
@@ -133,7 +133,7 @@ export interface ServerTestResult {
   /** Selectable models declared by an Off Grid Desktop gateway. */
   modelCatalog?: RemoteModelCatalog;
   /** Model-management contract detected during discovery. */
-  modelManagement?: 'offgrid-desktop-v1';
+  modelManagement?: 'Zamdai-desktop-v1';
   /** Server info (version, type, etc.) */
   serverInfo?: ServerInfo;
 }

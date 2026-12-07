@@ -22,7 +22,7 @@ import {
   collapseSplitGgufParts,
   type HFSearchResult,
   type ModelFileVariant,
-} from '@offgrid/models';
+} from '@Zamdai/models';
 
 const splitPartOf = (part: ModelFile): NonNullable<ModelFile['parts']>[number] => ({
   name: part.name,
@@ -44,7 +44,7 @@ class HuggingFaceService {
   }
 
   /**
-   * What the person searches: the shared search (@offgrid/models), so the phone and the desktop
+   * What the person searches: the shared search (@Zamdai/models), so the phone and the desktop
    * show the same results. Every upload of one model is one result, led by the most trusted one,
    * with the others counted as variants; a model a newer release replaces goes last.
    */
@@ -186,7 +186,7 @@ class HuggingFaceService {
     modelId: string,
     revision = 'main',
   ): Promise<ModelFile[]> {
-    // The current files come from the shared listing (@offgrid/models): subfolders included, MTP
+    // The current files come from the shared listing (@Zamdai/models): subfolders included, MTP
     // heads and draft models never offered as a size, and a projector only when it is named for this
     // model or is the repo's generic one. A pinned revision (vision repair) reads that revision here.
     if (revision === 'main') {

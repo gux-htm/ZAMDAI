@@ -1,5 +1,5 @@
-import { t } from '@offgrid/i18n';
-import type { Readiness } from '@offgrid/features';
+import { t } from '@Zamdai/i18n';
+import type { Readiness } from '@Zamdai/features';
 import { showAlert, type AlertState } from '../../utils/alertState';
 import { MODELS_TAB } from '../../hooks/useReadinessAction';
 

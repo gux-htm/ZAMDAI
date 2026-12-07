@@ -1,5 +1,5 @@
 /** Leaving onboarding's picks: they are kept (or none, on skip) and model setup comes next. */
-import type { Picks } from '@offgrid/features';
+import type { Picks } from '@Zamdai/features';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../../navigation/types';
 import { useAppStore } from '../../stores/appStore';

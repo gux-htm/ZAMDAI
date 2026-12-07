@@ -1,4 +1,4 @@
-import { isDraftModelFile, isImatrixFile, isLoadableOnDevice, isMtpHeadFile, splitGgufPartNames } from '@offgrid/models';
+import { isDraftModelFile, isImatrixFile, isLoadableOnDevice, isMtpHeadFile, splitGgufPartNames } from '@Zamdai/models';
 import { LlamaContext } from 'llama.rn';
 import RNFS from 'react-native-fs';
 import { statFile } from '../utils/fileStat';

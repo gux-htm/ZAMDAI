@@ -30,7 +30,7 @@ export type RootStackParamList = {
   // Former SettingsStack
   ModelSettings: undefined;
   RemoteServers: undefined;
-  /** `needsKey`: the scan found Off Grid AI Desktop, and it asks for an API key. */
+  /** `needsKey`: the scan found ZAMDAI Desktop, and it asks for an API key. */
   RemoteServerEditor: { serverId?: string; needsKey?: boolean; preset?: 'boost' } | undefined;
   DeviceInfo: undefined;
   StorageSettings: undefined;

@@ -25,7 +25,7 @@ interface Props {
 }
 
 /**
- * Dismissible Settings banner promoting Off Grid AI Pro. Self-gates on the store
+ * Dismissible Settings banner promoting ZAMDAI Pro. Self-gates on the store
  * (hidden once Pro is active or the banner is dismissed). Flat, token-only, and
  * weights <= 400 per docs/design.
  */
@@ -57,7 +57,7 @@ export const ProUpsellBanner: React.FC<Props> = ({ trigger, onGetPro, onEnterKey
                 style={styles.logo}
                 accessibilityIgnoresInvertColors
               />
-              <Text style={styles.title}>Off Grid AI Pro</Text>
+              <Text style={styles.title}>ZAMDAI Pro</Text>
             </View>
             <Text style={styles.desc}>
               Keep your work in context with memory, Sync, and actions you approve.

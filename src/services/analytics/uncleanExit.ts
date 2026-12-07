@@ -8,7 +8,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { ignore } from './values';
 
-const KEY = 'offgrid.analytics.uncleanExit';
+const KEY = 'Zamdai.analytics.uncleanExit';
 
 export interface UncleanExitMarker {
   stage: 'load' | 'generate';

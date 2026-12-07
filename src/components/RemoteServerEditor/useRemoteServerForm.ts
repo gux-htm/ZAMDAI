@@ -33,7 +33,7 @@ function applyDiscoveredModelIds(
   result: ServerTestResult,
   setters: ModelIdSetters,
 ): void {
-  if (result.modelManagement === 'offgrid-desktop-v1') {
+  if (result.modelManagement === 'Zamdai-desktop-v1') {
     setters.text(result.mediaModels?.text ?? '');
     setters.image(result.mediaModels?.image ?? '');
     setters.video(result.mediaModels?.video ?? '');
@@ -254,7 +254,7 @@ export function useRemoteServerForm({
           : {}),
         ...(voiceModelId.trim() ? { voice: voiceModelId.trim() } : {}),
       };
-      const desktopManaged = modelManagement === 'offgrid-desktop-v1';
+      const desktopManaged = modelManagement === 'Zamdai-desktop-v1';
       const activateDesktopSelections = async (
         serverId: string,
         current: RemoteMediaModelIds,

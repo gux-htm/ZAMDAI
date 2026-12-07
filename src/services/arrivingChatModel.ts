@@ -8,7 +8,7 @@
  * what waited for it.
  */
 import { useMemo } from 'react';
-import { modelDisplayName, splitGgufModelName } from '@offgrid/models';
+import { modelDisplayName, splitGgufModelName } from '@Zamdai/models';
 import type { DownloadedModel } from '../types';
 import type { DownloadEntry, DownloadStatus } from '../utils/downloadStatus';
 import { useDownloadStore } from '../stores/downloadStore';

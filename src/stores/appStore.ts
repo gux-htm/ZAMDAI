@@ -1,21 +1,21 @@
-import type { ImageParameterStore, WebSearchSettings } from '@offgrid/models';
+import type { ImageParameterStore, WebSearchSettings } from '@Zamdai/models';
 import type { ModalityName, ProcessorPlace } from '../types';
 import { videoModelDisplayName } from '../utils/modelHelpers';
 import type {
   ModelEntry,
   VideoGenerationRequestContract,
-} from '@offgrid/models';
+} from '@Zamdai/models';
 import type { VideoModel } from '../services/videoModelFiles';
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import RNFS from 'react-native-fs';
-import type { RecordProvenance } from '@offgrid/sync';
+import type { RecordProvenance } from '@Zamdai/sync';
 import {
   DEFAULT_SILENCE_AFTER_SPEECH_MS,
   DEFAULT_SPEAKER_DRAIN_MS,
-} from '@offgrid/speech';
+} from '@Zamdai/speech';
 import {
   DEFAULT_MAX_TOOL_CALLS,
   MOBILE_MTP_DRAFT_TOKENS,
@@ -24,7 +24,7 @@ import {
   withModelThinking,
   type ModelThinking,
   type ModelThinkingMap,
-} from '@offgrid/models';
+} from '@Zamdai/models';
 import { APP_CONFIG } from '../constants';
 import type { ChatGroupBy, ChatSortBy } from '../utils/chatGrouping';
 import { createHydrationGatedStorage } from '../utils/hydrationGatedStorage';
@@ -59,7 +59,7 @@ import {
   type FeatureSwitches,
   type Picks,
   type SwitchableFeature,
-} from '@offgrid/features';
+} from '@Zamdai/features';
 import { repairedTextSelection } from '../services/activeModelService/selectedTextModel';
 import { defaultImageSteps } from '../utils/imageGenAdvice';
 
@@ -136,7 +136,7 @@ export type AppSettings = {
    */
   voiceTurnMode: VoiceTurnMode;
   /** The pause that ends a spoken turn, in ms. The person's trade between lag and being cut off
-   *  mid-thought; defaults and choices live in @offgrid/speech. */
+   *  mid-thought; defaults and choices live in @Zamdai/speech. */
   voiceSilenceAfterSpeechMs: number;
   /** The wait after a reply finishes before the mic may reopen, in ms. Covers the speaker's
    *  physical tail - too short and the recorder hears the assistant's own voice. */

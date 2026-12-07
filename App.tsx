@@ -1,5 +1,5 @@
 /**
- * Off Grid - On-Device AI Chat Application
+ * ZAMDAI - On-Device AI Chat Application
  * Private AI assistant that runs entirely on your device
  */
 

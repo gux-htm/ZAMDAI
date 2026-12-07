@@ -27,7 +27,7 @@ import {
   REASONING_BUDGET_AUTO,
   REASONING_BUDGET_OPTIONS,
   reasoningBudgetLabel,
-} from '@offgrid/models';
+} from '@Zamdai/models';
 import { HTP_ENABLED as HTP_UI_ENABLED } from '../../config/featureFlags';
 import { createTextGenAdvancedStyles } from './textGenAdvancedStyles';
 import { SegmentedRow, BOOL_OPTIONS, type PillOption } from './segmentedRow';
@@ -217,7 +217,7 @@ export function thinkingBudgetSteps(maxTokensSetting: number): number[] {
 }
 
 /** llama.rn path only: the cap rides the completion request as thinking_budget_tokens
- *  (shared rule: @offgrid/models thinkingBudgetPayload). LiteRT has no thinking channel. */
+ *  (shared rule: @Zamdai/models thinkingBudgetPayload). LiteRT has no thinking channel. */
 export const ThinkingBudgetSelector: React.FC<{ compact?: boolean }> = ({ compact = false }) => {
   const styles = useThemedStyles(createTextGenAdvancedStyles);
   const { settings, updateSettings } = useAppStore();

@@ -13,7 +13,7 @@ import { useResidentRows, ejectResident, type ModelRowLabels, type ModelRowType 
 import { remoteServerManager } from '../../services/remoteServerManager';
 import { useRemoteServerStore } from '../../stores/remoteServerStore';
 import logger from '../../utils/logger';
-import type { ReadinessAction } from '@offgrid/features';
+import type { ReadinessAction } from '@Zamdai/features';
 import { ReadinessLine } from '../ReadinessLine';
 import { useReadinessAction } from '../../hooks/useReadinessAction';
 import { useTextModelReadiness } from '../../hooks/useTextModelReadiness';

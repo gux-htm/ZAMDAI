@@ -3,17 +3,17 @@
  * Chrome Custom Tabs on Android). The page holds the live price and the payment, so a price
  * change never needs an app release. Where no in-app browser exists, the system browser opens.
  *
- * After payment the page offers "Paste your key in the app", a link to offgrid://pro/unlock:
+ * After payment the page offers "Paste your key in the app", a link to Zamdai://pro/unlock:
  * the app closes the sheet and opens the key field (startProCheckoutReturn).
  */
 import { Linking } from 'react-native';
 import InAppBrowser from 'react-native-inappbrowser-reborn';
 import { withUtm } from '../utils/utm';
 
-/** getoffgridai.co/pro/app/: the buy card alone, no site header or footer. */
-export const PRO_CHECKOUT_SHEET_URL = 'https://getoffgridai.co/pro/app/';
+/** getZamdaiai.co/pro/app/: the buy card alone, no site header or footer. */
+export const PRO_CHECKOUT_SHEET_URL = 'https://getZamdaiai.co/pro/app/';
 /** The page's way back: closes the sheet and opens the key field. */
-export const PRO_UNLOCK_URL = 'offgrid://pro/unlock';
+export const PRO_UNLOCK_URL = 'Zamdai://pro/unlock';
 
 /**
  * Opens checkout; `medium` tags where the tap came from, `theme` keeps the page in the app's

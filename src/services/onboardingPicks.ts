@@ -1,13 +1,13 @@
 /**
  * What onboarding's picks change on the phone. The groups, features and rules live in
- * @offgrid/features; this file maps them onto the phone's own setup, screens and Home.
+ * @Zamdai/features; this file maps them onto the phone's own setup, screens and Home.
  */
 import {
   guideTopicsFor,
   modelKindsFor,
   type ModelKind,
   type Picks,
-} from '@offgrid/features';
+} from '@Zamdai/features';
 import type { AutoSetupModelKind } from './autoSetupPlan';
 
 export const PICKS_PLATFORM = 'mobile' as const;

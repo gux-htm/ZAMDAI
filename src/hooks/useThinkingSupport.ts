@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { thinkingSupportOf, type ThinkingSupport } from '@offgrid/models';
+import { thinkingSupportOf, type ThinkingSupport } from '@Zamdai/models';
 import { useAppStore, useRemoteServerStore } from '../stores';
 import { activeTextCapabilities } from '../services/engines';
 import type { DownloadedModel, RemoteModel } from '../types';
@@ -10,7 +10,7 @@ const OLLAMA_PORT = ':11434';
 /**
  * How the active text model takes thinking, from what the app already knows about it (engine
  * capabilities and the remote server's discovered capabilities), never from its name. The levels it
- * offers come from the shared rule (@offgrid/models thinkingSupportOf / thinkingEffortsFor).
+ * offers come from the shared rule (@Zamdai/models thinkingSupportOf / thinkingEffortsFor).
  *
  * - local llama.rn: a switch plus a token cap (thinking_budget_tokens) -> budget
  * - LiteRT: a switch only

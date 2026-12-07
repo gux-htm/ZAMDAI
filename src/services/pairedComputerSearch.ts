@@ -1,4 +1,4 @@
-import { searchRemoteComputer, type RemoteSearchOutcome } from '@offgrid/rag';
+import { searchRemoteComputer, type RemoteSearchOutcome } from '@Zamdai/rag';
 import type { RemoteServer } from '../types';
 import { remoteServerManager } from './remoteServerManager';
 import {
@@ -6,12 +6,12 @@ import {
   remoteAuthorizationHeaders,
 } from './remoteTransportPolicy';
 
-/** The paired Off Grid AI Desktop this phone searches: the active server when it is one, else the first. */
+/** The paired ZAMDAI Desktop this phone searches: the active server when it is one, else the first. */
 export function pairedComputer(
   servers: readonly RemoteServer[],
   activeServerId: string | null,
 ): RemoteServer | null {
-  const computers = servers.filter(server => server.modelManagement === 'offgrid-desktop-v1');
+  const computers = servers.filter(server => server.modelManagement === 'Zamdai-desktop-v1');
   return computers.find(server => server.id === activeServerId) ?? computers[0] ?? null;
 }
 

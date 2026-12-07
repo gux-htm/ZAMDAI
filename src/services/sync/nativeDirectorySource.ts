@@ -4,7 +4,7 @@ import {
   pickDirectory,
 } from '@react-native-documents/picker';
 import { NativeModules, PermissionsAndroid, Platform } from 'react-native';
-import type { AmbientDirectoryAccessCopy } from '@offgrid/sync';
+import type { AmbientDirectoryAccessCopy } from '@Zamdai/sync';
 
 /**
  * The grant Android uses for its Downloads folder, where there is no folder grant to hold.
@@ -128,7 +128,7 @@ function downloadsAccessCopy(): AmbientDirectoryAccessCopy | undefined {
   return {
     configureLabel: access?.media ? 'Start watching' : 'Allow media access',
     description:
-      'New pictures and video saved to your Downloads folder go to your paired devices while the app is open. Android does not let apps pick this folder, so Off Grid AI asks for media access instead.',
+      'New pictures and video saved to your Downloads folder go to your paired devices while the app is open. Android does not let apps pick this folder, so ZAMDAI asks for media access instead.',
     limitation:
       'Android only shows apps the pictures and video in Downloads. Sharing PDFs and other downloads needs all files access.',
     ...(access?.canRequestAllFiles !== false

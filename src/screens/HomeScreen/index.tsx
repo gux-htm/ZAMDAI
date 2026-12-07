@@ -56,7 +56,7 @@ import { useActiveRemoteModelLabels } from '../../hooks/useActiveRemoteModelLabe
 import { openSupportEmail } from '../../utils/supportEmail';
 import { SCROLL_DEPTH_PROPS } from '../../constants/scrollDepth';
 import { useGetPro } from '../../hooks/useGetPro';
-import { boostPromoVisible } from '@offgrid/models';
+import { boostPromoVisible } from '@Zamdai/models';
 import { boostPromo } from '../../services/analytics/analytics';
 import { useOpenBoost } from '../../hooks/useOpenBoost';
 import { useWideLayout } from '../../hooks/useWideLayout';
@@ -348,7 +348,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ navigation }) => {
                   accessible={false}
                   testID="home-app-logo"
                 />
-                <Text style={styles.title} accessibilityRole="header" numberOfLines={1}>Off Grid AI</Text>
+                <Text style={styles.title} accessibilityRole="header" numberOfLines={1}>ZAMDAI</Text>
               </View>
               <View style={styles.headerActions}>
                 {/* What it does for you: every feature, and an Ask box (Mac, 2026-11-17).
@@ -369,13 +369,13 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ navigation }) => {
                   onPress={() => getPro('home-crown')}
                   style={styles.crownButton}
                   accessibilityRole="button"
-                  accessibilityLabel="Open Off Grid AI Pro"
+                  accessibilityLabel="Open ZAMDAI Pro"
                 >
                   <IconMC name="crown" size={18} color={colors.textSecondary} />
                 </TouchableOpacity>
               </View>
             </View>
-            {/* Two rows (hand check 2026-11-06: one row cut the name to "Off Grid AI…"): the name with
+            {/* Two rows (hand check 2026-11-06: one row cut the name to "ZAMDAI…"): the name with
                 its icons above, the promise with the one main action below. */}
             <View style={styles.promiseRow}>
               {/* The brand's promise, word for word (brand_tone_voice: never "nothing leaves your device"). Balanced
@@ -475,7 +475,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ navigation }) => {
                 hapticType="selection"
                 testID="home-notes-card"
                 accessibilityRole="button"
-                accessibilityLabel={notesUnlocked ? 'Notes' : 'Notes, part of Off Grid AI Pro'}
+                accessibilityLabel={notesUnlocked ? 'Notes' : 'Notes, part of ZAMDAI Pro'}
               >
                 <Icon name="file-text" size={18} color={colors.textSecondary} />
                 <View style={styles.galleryCardInfo}>
@@ -499,7 +499,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ navigation }) => {
                   hapticType="selection"
                   testID="home-vault-card"
                   accessibilityRole="button"
-                  accessibilityLabel={vaultUnlocked ? 'Vault' : 'Vault, part of Off Grid AI Pro'}
+                  accessibilityLabel={vaultUnlocked ? 'Vault' : 'Vault, part of ZAMDAI Pro'}
                 >
                   <Icon name="lock" size={18} color={colors.textSecondary} />
                   <View style={styles.galleryCardInfo}>
@@ -517,8 +517,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ navigation }) => {
                 style={styles.galleryCard}
                 onPress={() =>
                   openSupportEmail({
-                    subject: '[Idea] Off Grid AI Mobile',
-                    body: 'Hi,\n\nI would like to see this in Off Grid AI Mobile:\n\n',
+                    subject: '[Idea] ZAMDAI Mobile',
+                    body: 'Hi,\n\nI would like to see this in ZAMDAI Mobile:\n\n',
                   })
                 }
                 hapticType="selection"
@@ -536,7 +536,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ navigation }) => {
             </ListGroup>
           </AnimatedEntry>
 
-          {/* Off Grid AI Desktop — live announcement; owns its own copy/dismiss state. */}
+          {/* ZAMDAI Desktop — live announcement; owns its own copy/dismiss state. */}
           <DesktopPromoCard />
           {picksBeside ? <HomePicks /> : null}
           </View>

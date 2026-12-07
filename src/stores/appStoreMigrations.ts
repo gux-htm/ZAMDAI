@@ -18,7 +18,7 @@ interface PersistedStateMigrationContext {
   documentsPath?: string;
 }
 import { Platform } from 'react-native';
-import { parseFeatureSwitches } from '@offgrid/features';
+import { parseFeatureSwitches } from '@Zamdai/features';
 import { withoutReasoning } from '../utils/messageContent';
 import { INFERENCE_BACKENDS } from '../types';
 

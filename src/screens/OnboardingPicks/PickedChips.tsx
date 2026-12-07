@@ -11,7 +11,7 @@ import type { ThemeColors, ThemeShadows } from '../../theme';
 import { useAppStore } from '../../stores/appStore';
 import { pickedTopics } from '../../services/onboardingPicks';
 import { mobileGuideTopics } from '../GuideScreen/guideTopics';
-import { t } from '@offgrid/i18n';
+import { t } from '@Zamdai/i18n';
 
 export const PickedChips: React.FC = () => {
   const { colors } = useTheme();

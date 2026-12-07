@@ -7,8 +7,8 @@
  */
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-const IN_FLIGHT_KEY = 'offgrid.llm.copiedLoadInFlight';
-const CRASHED_KEY = 'offgrid.llm.lowMemoryModels';
+const IN_FLIGHT_KEY = 'Zamdai.llm.copiedLoadInFlight';
+const CRASHED_KEY = 'Zamdai.llm.lowMemoryModels';
 
 /** A full disk (POSIX 28 on iPhone) must never fail a load: the guard is best effort. */
 const ignore = (): undefined => undefined;

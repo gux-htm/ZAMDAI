@@ -66,7 +66,7 @@ export const AnalyticsInfoScreen: React.FC = () => {
       <ScreenHeader title="What we share" onBack={() => navigation.goBack()} />
       <ScrollView contentContainerStyle={styles.content}>
         <Text style={styles.intro}>
-          Off by default. If you turn on Anonymous stats or Crash reports, Off Grid AI sends counts of
+          Off by default. If you turn on Anonymous stats or Crash reports, ZAMDAI sends counts of
           what was used and error reports that help us fix what breaks. We never see your prompts, replies or
           files. Turn it off any time in Settings.
         </Text>

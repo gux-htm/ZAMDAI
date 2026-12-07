@@ -27,7 +27,7 @@ import { MessageOverlays } from './components/MessageOverlays';
 import { MarkdownText } from '../MarkdownText';
 import { formatTime, formatDuration, buildMessageData } from './utils';
 import { RestyleButton } from '../MediaStyles/RestyleButton';
-import { mediaStyle } from '@offgrid/models';
+import { mediaStyle } from '@Zamdai/models';
 import { useChatStore } from '../../stores/chatStore';
 import { ThinkingBlock } from './components/ThinkingBlock';
 import {
@@ -38,7 +38,7 @@ import {
 } from './components/ToolMessages';
 import type { ChatMessageProps } from './types';
 import type { Message } from '../../types';
-import { isSupportingChatContext } from '@offgrid/sync';
+import { isSupportingChatContext } from '@Zamdai/sync';
 import { VersionSwitcher } from './components/VersionSwitcher';
 import { messageAction } from '../../services/analytics/analytics';
 

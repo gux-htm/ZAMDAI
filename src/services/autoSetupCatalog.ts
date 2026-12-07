@@ -104,9 +104,9 @@ export async function loadAutoSetupCompatibleCatalog(
     };
   });
   const videoExclusionReason = video.length ? undefined
-    : !videoOn ? 'Video needs Off Grid AI Pro.'
+    : !videoOn ? 'Video needs ZAMDAI Pro.'
     : packs.length
-      ? 'Videos are made on your computer with Off Grid AI Desktop.'
+      ? 'Videos are made on your computer with ZAMDAI Desktop.'
       : 'Auto Setup has no complete video model to download.';
   const embedding = [BUNDLED_EMBEDDING_MODEL, ...RECOMMENDED_EMBEDDING_MODELS]
     .map((model, index) => ({

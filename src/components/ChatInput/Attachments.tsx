@@ -1,4 +1,4 @@
-import { permissionReadiness, type Readiness } from '@offgrid/features';
+import { permissionReadiness, type Readiness } from '@Zamdai/features';
 import { askPermission, readPermission } from '../../services/osPermissions';
 import React, { useState, useRef } from 'react';
 

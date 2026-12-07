@@ -77,7 +77,7 @@ const createStyles = (colors: ThemeColors, shadows: ThemeShadows) => ({
   container: { gap: SPACING.xs as number, marginBottom: SPACING.md },
   label: { ...TYPOGRAPHY.label, color: colors.textMuted, textTransform: 'uppercase' as const },
   trigger: {
-    minHeight: 44, borderWidth: 1, borderColor: colors.border, borderRadius: 8,
+    minHeight: 44, borderWidth: 1, borderColor: colors.border, borderRadius: 14,
     paddingHorizontal: SPACING.md, flexDirection: 'row' as const,
     alignItems: 'center' as const, justifyContent: 'space-between' as const,
     backgroundColor: colors.surface,
@@ -89,7 +89,7 @@ const createStyles = (colors: ThemeColors, shadows: ThemeShadows) => ({
   options: { padding: SPACING.lg, paddingBottom: SPACING.xxl },
   option: {
     minHeight: 48, paddingHorizontal: SPACING.md, borderWidth: 1, borderColor: colors.border,
-    borderRadius: 8, marginBottom: SPACING.sm, flexDirection: 'row' as const,
+    borderRadius: 14, marginBottom: SPACING.sm, flexDirection: 'row' as const,
     alignItems: 'center' as const, justifyContent: 'space-between' as const,
     backgroundColor: colors.surface,
   },

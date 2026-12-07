@@ -9,7 +9,7 @@ import {
   type BackendBenchResult,
   type MobileBackend,
   type MobileDevice,
-} from '@offgrid/models';
+} from '@Zamdai/models';
 import logger from '../utils/logger';
 import { useAppStore } from '../stores/appStore';
 import type { InferenceBackend } from '../types';
@@ -24,7 +24,7 @@ import { savePlacements, type ModalityPlacement } from './modalityBackends';
 /**
  * "Use fastest settings" on a phone: gather the device facts, measure each backend the device
  * class may run, and write the shared table's answer into settings. The rules live in
- * @offgrid/models (planMobileFastestSettings); this is the IO around them.
+ * @Zamdai/models (planMobileFastestSettings); this is the IO around them.
  */
 
 /** The whole benchmark stops after this long; a backend not reached by then counts as failed. */

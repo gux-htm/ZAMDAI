@@ -1,12 +1,12 @@
-import { t } from '@offgrid/i18n';
+import { t } from '@Zamdai/i18n';
 /**
  * Remote Servers
  *
- * Point this phone at a machine that can run models it cannot: Off Grid AI Desktop on a Mac,
+ * Point this phone at a machine that can run models it cannot: ZAMDAI Desktop on a Mac,
  * or an Ollama / LM Studio server on the same network.
  */
 
-import { wifiReadiness } from '@offgrid/features';
+import { wifiReadiness } from '@Zamdai/features';
 import { isOnLocalNetwork } from '../utils/network';
 import React, { useState, useCallback, useEffect, useRef } from 'react';
 import { AppSwitch } from '../components/AppSwitch';
@@ -42,7 +42,7 @@ const DESKTOP_URL = withUtm(OFF_GRID_DESKTOP_URL, 'remote-servers');
 const STATUS_AMBER = '#F59E0B';
 
 const SCAN_KINDS: Array<{ kind: DiscoverableServerKind; label: string; port: number }> = [
-  { kind: 'gateway', label: 'Off Grid AI Desktop', port: 7878 },
+  { kind: 'gateway', label: 'ZAMDAI Desktop', port: 7878 },
   { kind: 'ollama', label: 'Ollama', port: 11434 },
   { kind: 'lmstudio', label: 'LM Studio', port: 1234 },
 ];
@@ -307,18 +307,18 @@ export const RemoteServersScreen: React.FC = () => {
             <View style={styles.empty}>
               <Text style={styles.emptyTitle}>No servers yet</Text>
               <Text style={styles.emptyText}>
-                Off Grid AI Desktop serves your Mac&apos;s models to this phone.
+                ZAMDAI Desktop serves your Mac&apos;s models to this phone.
                 Ollama and LM Studio work the same way.
               </Text>
               <TouchableOpacity
                 style={styles.desktopLink}
                 onPress={openDesktopUrl}
                 accessibilityRole="link"
-                accessibilityLabel="Get Off Grid AI Desktop"
+                accessibilityLabel="Get ZAMDAI Desktop"
               >
                 <Icon name="monitor" size={14} color={theme.colors.primary} />
                 <Text style={styles.desktopLinkText}>
-                  Get Off Grid AI Desktop
+                  Get ZAMDAI Desktop
                 </Text>
               </TouchableOpacity>
             </View>

@@ -5,7 +5,7 @@ import {
   SpeechEndpointTimer,
   SPEECH_ONSET_LOOKBACK_MS,
   DEFAULT_SILENCE_AFTER_SPEECH_MS,
-} from '@offgrid/speech';
+} from '@Zamdai/speech';
 import { callHook, HOOKS } from '../../bootstrap/hookRegistry';
 import { voiceSession } from '../../services/voiceSession';
 import logger from '../../utils/logger';

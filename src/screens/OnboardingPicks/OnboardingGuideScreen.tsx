@@ -8,7 +8,7 @@ import { Text, View } from 'react-native';
 import { ScrollView } from '../../components/ScrollView';
 import Icon from 'react-native-vector-icons/Feather';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
-import { DEFAULT_PICKS } from '@offgrid/features';
+import { DEFAULT_PICKS } from '@Zamdai/features';
 import { AliveScreen } from '../../components/AliveScreen';
 import { Button } from '../../components/Button';
 import { ScreenHeader } from '../../components/ScreenHeader';

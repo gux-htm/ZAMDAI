@@ -35,7 +35,7 @@ export const createStyles = (colors: ThemeColors, shadows: ThemeShadows) => ({
   attachmentClip: {
     width: '100%' as const,
     height: '100%' as const,
-    borderRadius: 12,
+    borderRadius: 20,
     overflow: 'hidden' as const,
     backgroundColor: colors.surfaceGlass,
   },
@@ -92,7 +92,7 @@ export const createStyles = (colors: ThemeColors, shadows: ThemeShadows) => ({
     flexDirection: 'row' as const,
     alignItems: 'center' as const,
     backgroundColor: colors.surface,
-    borderRadius: 8,
+    borderRadius: 14,
     paddingLeft: 8,
     gap: 2,
   },

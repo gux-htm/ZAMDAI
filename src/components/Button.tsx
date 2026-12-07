@@ -100,7 +100,7 @@ const createStyles = (colors: ThemeColors, _shadows: ThemeShadows) => ({
     flexDirection: 'row' as const,
     alignItems: 'center' as const,
     justifyContent: 'center' as const,
-    borderRadius: 8,
+    borderRadius: 16,
     gap: SPACING.sm,
   },
   // The screen's main action: lifted on the surface layer with the brand's soft emerald halo

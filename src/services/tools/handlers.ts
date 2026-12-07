@@ -1,7 +1,7 @@
 import { videoSeam } from '../../bootstrap/videoSeam';
 import { Platform } from 'react-native';
 import DeviceInfo from 'react-native-device-info';
-import { describeTurnStatus } from '@offgrid/rag/documents';
+import { describeTurnStatus } from '@Zamdai/rag/documents';
 import { ToolCall, ToolResult } from './types';
 import { useDocumentTurnStatusStore } from '../documents/progressStore';
 import type * as DocumentChatTurn from '../documents/chatTurn';
@@ -12,7 +12,7 @@ import {
   formatWebSearchResults,
   searchWeb,
   webSearchNeeds,
-} from '@offgrid/models';
+} from '@Zamdai/models';
 import { useAppStore } from '../../stores/appStore';
 import { getWebSearchKey } from '../webSearchKey';
 import { toolFeature } from '../analytics/values';
@@ -105,7 +105,7 @@ async function dispatchTool(call: ToolCall): Promise<string> {
 }
 
 /**
- * Web search: providers, order, parsing and the "unavailable" rule live in @offgrid/models, the same as
+ * Web search: providers, order, parsing and the "unavailable" rule live in @Zamdai/models, the same as
  * on the computer. This brings the person's choice from settings and their key from the Keychain.
  */
 async function handleWebSearch(query: string): Promise<string> {

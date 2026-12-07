@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { FEATURE_NAMES } from '@offgrid/features';
+import { FEATURE_NAMES } from '@Zamdai/features';
 import { View, Text } from 'react-native';
 import { ScrollView } from '../../components/ScrollView';
 import { TouchableOpacity } from '../../components/Touchable';
@@ -30,7 +30,7 @@ import type { RootStackParamList } from '../../navigation/types';
 import { proPaywallViewed, proPurchased } from '../../services/analytics/analytics';
 import { AliveScreen } from '../../components/AliveScreen';
 
-// Off Grid AI Pro is the ambient intelligence layer across desktop + phone, not a
+// ZAMDAI Pro is the ambient intelligence layer across desktop + phone, not a
 // mobile feature list. These pillars mirror the early-access page framing.
 const PILLARS = [
   {
@@ -128,7 +128,7 @@ export const ProDetailScreen: React.FC = () => {
       {/* The app's one header, like every other screen: a back arrow, the title, and this device's
           entitlement state where a screen's actions go. */}
       <ScreenHeader
-        title="Off Grid AI Pro"
+        title="ZAMDAI Pro"
         onBack={() => {
           if (navigation.canGoBack()) navigation.goBack();
           else navigation.replace('Main', { screen: 'HomeTab' });
@@ -274,7 +274,7 @@ export const ProDetailScreen: React.FC = () => {
         )}
 
         {/* Cross-device companion. Pro is one mind across laptop + phone, so every
-            Pro surface points to Off Grid AI Desktop. Shown in both states. */}
+            Pro surface points to ZAMDAI Desktop. Shown in both states. */}
         <TouchableOpacity
           style={styles.desktopRow}
           onPress={desktop.onPress}

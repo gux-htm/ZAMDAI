@@ -1,15 +1,15 @@
 import { DownloadedModel, ModelFile } from '../types';
-import type { MobileLiteRTCatalogEntry } from '@offgrid/models';
+import type { MobileLiteRTCatalogEntry } from '@Zamdai/models';
 import { fileExceedsBudget } from './memoryBudget';
 import { registerBundledCatalog, useWithRemoteCatalog, withRemoteCatalog } from '../stores/modelCatalogStore';
 
 // Synthetic parent id for the curated LiteRT models. Used both as the model id
 // in the ModelsScreen browser and as the download id in onboarding so a model
 // downloaded in either place resolves to the same `${LITERT_PARENT_ID}/${file}`.
-export const LITERT_PARENT_ID = 'offgrid/litert-recommended';
+export const LITERT_PARENT_ID = 'Zamdai/litert-recommended';
 
 /**
- * The shared catalog shape (@offgrid/models). `maxContextTokens` is the supported context for the
+ * The shared catalog shape (@Zamdai/models). `maxContextTokens` is the supported context for the
  * pinned artifact, not the default load budget. `confirmDownload` is warning COPY to surface before
  * downloading this file — DATA only, not a device-blind "always warn" flag. Whether the warning
  * actually shows is a device-aware decision made by the caller (fileExceedsBudget: the file's size

@@ -6,7 +6,7 @@ import { View, Text } from 'react-native';
 import { ScrollView } from './ScrollView';
 import { TouchableOpacity } from './Touchable';
 import Icon from 'react-native-vector-icons/Feather';
-import type { StoredDocument } from '@offgrid/rag/documents';
+import type { StoredDocument } from '@Zamdai/rag/documents';
 import { AppSheet } from './AppSheet';
 import { useTheme, useThemedStyles } from '../theme';
 import type { ThemeColors, ThemeShadows } from '../theme';

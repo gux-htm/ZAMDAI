@@ -145,7 +145,7 @@ const createStyles = (colors: ThemeColors, _shadows: ThemeShadows) => ({
     justifyContent: 'center' as const,
     borderWidth: 1,
     borderColor: colors.border,
-    borderRadius: 8,
+    borderRadius: 14,
     backgroundColor: 'transparent',
   },
   buttonText: {

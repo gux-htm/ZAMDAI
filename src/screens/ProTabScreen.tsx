@@ -1,12 +1,12 @@
 /**
  * The Pro tab: every Pro feature on this phone, one tap from its door. With Pro a row opens the
  * feature; without it, the row opens the feature's page in the info guide, which says what it does
- * and has Get Pro. The list is the guide's own (@offgrid/models), so the two never disagree.
+ * and has Get Pro. The list is the guide's own (@Zamdai/models), so the two never disagree.
  */
 import React, { useCallback, useMemo, useState } from 'react';
 import { Text, View } from 'react-native';
 import { ScrollView } from '../components/ScrollView';
-import { boostPromoCopy } from '@offgrid/models';
+import { boostPromoCopy } from '@Zamdai/models';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
@@ -52,7 +52,7 @@ export const ProTabScreen: React.FC = () => {
     () => setAlertState(showAlert("You're offline", 'Connect to the internet to see the offer.')),
     [],
   ));
-  // Off Grid AI beyond this phone: Boost's cloud models, the desktop app and the browser extension.
+  // ZAMDAI beyond this phone: Boost's cloud models, the desktop app and the browser extension.
   const elsewhere = [
     { key: 'boost', icon: 'cloud', title: 'Boost', line: BOOST.line, external: true, onPress: openBoost },
     ...([['computer', 'Desktop'], ['extension', 'Browser extension']] as const).flatMap(([id, title]) => {
@@ -114,7 +114,7 @@ export const ProTabScreen: React.FC = () => {
         keyboardAware={!wide}
         contentContainerStyle={styles.content}
       >
-        {/* A wide window is two columns that fill it: Pro, the licence and Off Grid AI elsewhere on
+        {/* A wide window is two columns that fill it: Pro, the licence and ZAMDAI elsewhere on
             the left, every Pro feature on the right. A phone keeps one column in the same order. */}
         <View style={wide ? styles.wideColumns : undefined}>
           <View style={wide ? styles.wideColumn : undefined}>

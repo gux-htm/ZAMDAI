@@ -28,7 +28,7 @@ import {
   REMOTE_FETCH_REDIRECT_POLICY,
   remoteAuthorizationHeaders,
 } from '../services/remoteTransportPolicy';
-import { readOffGridDesktopModelState } from '../services/offGridDesktopModels';
+import { readZamdaiDesktopModelState } from '../services/ZamdaiDesktopModels';
 import { displayModelName } from '../utils/displayModelName';
 
 /** Timeout for model discovery fetches (non-critical, background operation) */
@@ -209,7 +209,7 @@ function defaultModelIds(catalog: RemoteModelCatalog): RemoteMediaModelIds {
 }
 
 /**
- * The Off Grid AI Desktop gateway tags every /v1/models entry with a modality
+ * The ZAMDAI Desktop gateway tags every /v1/models entry with a modality
  * `kind` (chat | vision | image | speech | transcription). Only chat/vision are
  * text models that belong in the chat model picker — image, speech (TTS) and
  * transcription (STT) models must not be listed as text. Servers that don't send
@@ -254,7 +254,7 @@ export async function testServerConnection(
       };
     }
 
-    const desktopState = await readOffGridDesktopModelState(server);
+    const desktopState = await readZamdaiDesktopModelState(server);
     if (desktopState) {
       return {
         success: true,
@@ -262,11 +262,11 @@ export async function testServerConnection(
         models: desktopState.textModels,
         mediaModels: desktopState.active,
         modelCatalog: desktopState.catalog,
-        modelManagement: 'offgrid-desktop-v1',
+        modelManagement: 'Zamdai-desktop-v1',
         serverInfo: { name: 'off-grid-desktop' },
       };
     }
-    if (server.modelManagement === 'offgrid-desktop-v1') {
+    if (server.modelManagement === 'Zamdai-desktop-v1') {
       return {
         success: false,
         error: 'Desktop model state could not be read.',
@@ -330,7 +330,7 @@ export async function testEndpointAndGetModels(
       createdAt: new Date().toISOString(),
       apiKey,
     };
-    const desktopState = await readOffGridDesktopModelState(tempServer);
+    const desktopState = await readZamdaiDesktopModelState(tempServer);
     if (desktopState) {
       return {
         success: true,
@@ -338,7 +338,7 @@ export async function testEndpointAndGetModels(
         models: desktopState.textModels,
         mediaModels: desktopState.active,
         modelCatalog: desktopState.catalog,
-        modelManagement: 'offgrid-desktop-v1',
+        modelManagement: 'Zamdai-desktop-v1',
         serverInfo: { name: 'off-grid-desktop' },
       };
     }

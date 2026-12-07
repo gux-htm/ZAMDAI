@@ -10,7 +10,7 @@
  *
  *   xcrun devicectl device copy from --device <udid> \
  *     --domain-type appDataContainer --domain-identifier <bundleId> \
- *     --source Documents/offgrid-debug.log --destination /tmp/offgrid-debug.log
+ *     --source Documents/Zamdai-debug.log --destination /tmp/Zamdai-debug.log
  *
  * It runs in every build (wired in App.tsx). Log lines hold metadata only, never chat content
  * (docs/ANALYTICS.md, Report a problem). Writes are buffered + flushed on an interval so high-frequency logging never
@@ -20,7 +20,7 @@
 import RNFS from 'react-native-fs';
 import { statFile } from './fileStat';
 
-const LOG_PATH = `${RNFS.DocumentDirectoryPath}/offgrid-debug.log`;
+const LOG_PATH = `${RNFS.DocumentDirectoryPath}/Zamdai-debug.log`;
 /** Rotate (keep the tail) once the file exceeds this, so it can't grow forever. */
 const MAX_BYTES = 5 * 1024 * 1024;
 const FLUSH_MS = 800;
@@ -32,7 +32,7 @@ const FLUSH_AT_LINES = 50;
 // multi-model ground-truth run can't drop the earliest captures — the whole point
 // is to miss nothing. Pull it alongside the debug log; delete it manually when done.
 // Dev builds only: a store build must not grow a file without bound.
-const WIRE_LOG_PATH = `${RNFS.DocumentDirectoryPath}/offgrid-wire.log`;
+const WIRE_LOG_PATH = `${RNFS.DocumentDirectoryPath}/Zamdai-wire.log`;
 const WIRE_CAPTURE = /\[WIRE-|\[LLM-Tools\]|tool call received/;
 let wireBuffer: string[] = [];
 let wireTimer: ReturnType<typeof setTimeout> | null = null;

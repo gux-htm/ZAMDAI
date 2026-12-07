@@ -34,13 +34,13 @@ import {
 } from './remoteServerManagerUtils';
 import { remoteAuthorizationHeaders } from './remoteTransportPolicy';
 import {
-  activateOffGridDesktopModel,
-  readOffGridDesktopDownload,
-  readOffGridDesktopRoom,
-  startOffGridDesktopDownload,
-  type OffGridDesktopDownload,
-  type OffGridDesktopRoom,
-} from './offGridDesktopModels';
+  activateZamdaiDesktopModel,
+  readZamdaiDesktopDownload,
+  readZamdaiDesktopRoom,
+  startZamdaiDesktopDownload,
+  type ZamdaiDesktopDownload,
+  type ZamdaiDesktopRoom,
+} from './ZamdaiDesktopModels';
 import { featureUsed, flowFinished, flowStep } from './analytics/analytics';
 
 /** Normalize an endpoint for identity comparison (lowercase, no trailing slashes). */
@@ -266,9 +266,9 @@ class RemoteServerManager {
     const server = store.getServerById(serverId);
     if (!server) throw new Error(`Server not found: ${serverId}`);
     const confirmedState =
-      server.modelManagement === 'offgrid-desktop-v1'
+      server.modelManagement === 'Zamdai-desktop-v1'
         ? await this.switching(async signal =>
-            activateOffGridDesktopModel(
+            activateZamdaiDesktopModel(
               {
                 ...server,
                 apiKey: (await this.getApiKey(serverId)) ?? undefined,
@@ -438,24 +438,24 @@ class RemoteServerManager {
     return storeApiKeyImpl(serverId, apiKey);
   }
 
-  /** Download a catalog model on an Off Grid AI Desktop, through its gateway. */
+  /** Download a catalog model on an ZAMDAI Desktop, through its gateway. */
   async startDesktopDownload(serverId: string, modelId: string, signal?: AbortSignal): Promise<void> {
-    await startOffGridDesktopDownload(await this.desktopServer(serverId), modelId, signal);
+    await startZamdaiDesktopDownload(await this.desktopServer(serverId), modelId, signal);
   }
 
-  /** How a download on an Off Grid AI Desktop is going. */
-  async readDesktopDownload(serverId: string, modelId: string, signal?: AbortSignal): Promise<OffGridDesktopDownload> {
-    return readOffGridDesktopDownload(await this.desktopServer(serverId), modelId, signal);
+  /** How a download on an ZAMDAI Desktop is going. */
+  async readDesktopDownload(serverId: string, modelId: string, signal?: AbortSignal): Promise<ZamdaiDesktopDownload> {
+    return readZamdaiDesktopDownload(await this.desktopServer(serverId), modelId, signal);
   }
 
   /** The Desktop's memory and installed models. */
-  async readDesktopRoom(serverId: string, signal?: AbortSignal): Promise<OffGridDesktopRoom> {
-    return readOffGridDesktopRoom(await this.desktopServer(serverId), signal);
+  async readDesktopRoom(serverId: string, signal?: AbortSignal): Promise<ZamdaiDesktopRoom> {
+    return readZamdaiDesktopRoom(await this.desktopServer(serverId), signal);
   }
 
   private async desktopServer(serverId: string): Promise<RemoteServer> {
     const server = useRemoteServerStore.getState().getServerById(serverId);
-    if (server?.modelManagement !== 'offgrid-desktop-v1') throw new Error('Connect Off Grid AI Desktop first.');
+    if (server?.modelManagement !== 'Zamdai-desktop-v1') throw new Error('Connect ZAMDAI Desktop first.');
     return { ...server, apiKey: (await this.getApiKey(serverId)) ?? undefined };
   }
 

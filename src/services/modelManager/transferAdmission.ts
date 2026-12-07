@@ -1,8 +1,8 @@
 import { statFile } from '../../utils/fileStat';
 import {
-  ogamModelTransferBlocker,
+  ZAMDAIModelTransferBlocker,
   type TransferredModelManifest,
-} from '@offgrid/sync';
+} from '@Zamdai/sync';
 import type { DownloadedModel, ModelFile } from '../../types';
 import {
   buildDownloadedModel,
@@ -14,7 +14,7 @@ export async function registerTransferredModelFile(
   manifest: TransferredModelManifest,
   modelsDir: string,
 ): Promise<DownloadedModel> {
-  const blocker = ogamModelTransferBlocker(manifest);
+  const blocker = ZAMDAIModelTransferBlocker(manifest);
   if (blocker || (manifest.kind !== 'text' && manifest.kind !== 'vision')) {
     throw new Error('Transferred model manifest is invalid');
   }

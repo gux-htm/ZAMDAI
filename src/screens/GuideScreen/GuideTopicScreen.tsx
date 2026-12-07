@@ -8,7 +8,7 @@ import { Text, View, useWindowDimensions } from 'react-native';
 import { ScrollView } from '../../components/ScrollView';
 import { useNavigation, useRoute, type RouteProp } from '@react-navigation/native';
 import Icon from 'react-native-vector-icons/Feather';
-import { guideWhereLabel } from '@offgrid/models';
+import { guideWhereLabel } from '@Zamdai/models';
 import { AliveScreen } from '../../components/AliveScreen';
 import { ScreenHeader } from '../../components/ScreenHeader';
 import { Button } from '../../components/Button';

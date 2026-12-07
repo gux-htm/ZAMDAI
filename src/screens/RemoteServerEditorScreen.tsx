@@ -22,7 +22,7 @@ import type { RootStackParamList } from '../navigation/types';
 import { useRemoteServerForm } from '../components/RemoteServerEditor/useRemoteServerForm';
 import { RemoteModelField } from '../components/RemoteServerEditor/RemoteModelField';
 import { createStyles } from '../components/RemoteServerEditor/styles';
-import { BOOST_SERVER } from '@offgrid/models';
+import { BOOST_SERVER } from '@Zamdai/models';
 import { useOpenBoost } from '../hooks/useOpenBoost';
 import type { RemoteModel } from '../types';
 
@@ -117,7 +117,7 @@ export const RemoteServerEditorScreen: React.FC = () => {
           style={[styles.input, form.errors.name && styles.inputError]}
           value={form.name}
           onChangeText={form.setName}
-          placeholder="Off Grid AI Desktop"
+          placeholder="ZAMDAI Desktop"
           placeholderTextColor={theme.colors.textMuted}
         />
         {form.errors.name ? (
@@ -180,7 +180,7 @@ export const RemoteServerEditorScreen: React.FC = () => {
           </View>
         ) : needsKey ? (
           <Text style={styles.helperText} testID="server-needs-key">
-            This computer asks for a key. Copy one from Off Grid AI Desktop,
+            This computer asks for a key. Copy one from ZAMDAI Desktop,
             Gateway, API keys.
           </Text>
         ) : null}
@@ -232,7 +232,7 @@ export const RemoteServerEditorScreen: React.FC = () => {
           placeholder="llama3.2"
           testID="server-text-model"
           loading={form.isTesting}
-          allowManualEntry={form.modelManagement !== 'offgrid-desktop-v1'}
+          allowManualEntry={form.modelManagement !== 'Zamdai-desktop-v1'}
         />
         <RemoteModelField
           label="Image model"
@@ -242,9 +242,9 @@ export const RemoteServerEditorScreen: React.FC = () => {
           placeholder="gpt-image-1"
           testID="server-image-model"
           loading={form.isTesting}
-          allowManualEntry={form.modelManagement !== 'offgrid-desktop-v1'}
+          allowManualEntry={form.modelManagement !== 'Zamdai-desktop-v1'}
         />
-        {form.modelManagement === 'offgrid-desktop-v1' && (
+        {form.modelManagement === 'Zamdai-desktop-v1' && (
           <RemoteModelField
             label="Video model"
             value={form.videoModelId}
@@ -264,7 +264,7 @@ export const RemoteServerEditorScreen: React.FC = () => {
           placeholder="whisper-1"
           testID="server-transcription-model"
           loading={form.isTesting}
-          allowManualEntry={form.modelManagement !== 'offgrid-desktop-v1'}
+          allowManualEntry={form.modelManagement !== 'Zamdai-desktop-v1'}
         />
         <RemoteModelField
           label="Voice model"
@@ -274,7 +274,7 @@ export const RemoteServerEditorScreen: React.FC = () => {
           placeholder="gpt-4o-mini-tts"
           testID="server-voice-model"
           loading={form.isTesting}
-          allowManualEntry={form.modelManagement !== 'offgrid-desktop-v1'}
+          allowManualEntry={form.modelManagement !== 'Zamdai-desktop-v1'}
         />
 
         <Text style={styles.label}>Notes (optional)</Text>

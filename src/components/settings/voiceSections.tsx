@@ -9,7 +9,7 @@ import {
   DEFAULT_SPEAKER_DRAIN_MS,
   secondsLabel,
   type VoiceTurnMode,
-} from '@offgrid/speech';
+} from '@Zamdai/speech';
 import { SegmentedRow, type PillOption } from './segmentedRow';
 
 /**
@@ -28,7 +28,7 @@ import { SegmentedRow, type PillOption } from './segmentedRow';
  * Voice mode only. Chat dictation is someone typing with their voice - they pause to think
  * mid-sentence and expect the recorder to wait - so it always behaves as 'tap'.
  */
-// Names, descriptions, choices and defaults come from @offgrid/speech, which owns them: desktop
+// Names, descriptions, choices and defaults come from @Zamdai/speech, which owns them: desktop
 // renders the same rows, and two settings screens describing one setting differently is the drift
 // this prevents.
 const VOICE_TURN_ORDER: VoiceTurnMode[] = ['tap', 'silence', 'handsfree'];

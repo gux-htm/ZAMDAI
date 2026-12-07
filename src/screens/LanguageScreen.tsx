@@ -3,7 +3,7 @@ import { View, Text, StyleSheet } from 'react-native';
 import { ScrollView } from '../components/ScrollView';
 import { useNavigation } from '@react-navigation/native';
 import Icon from 'react-native-vector-icons/Feather';
-import { LOCALES, resolveLocale } from '@offgrid/i18n';
+import { LOCALES, resolveLocale } from '@Zamdai/i18n';
 import { AliveScreen } from '../components/AliveScreen';
 import { ScreenHeader } from '../components/ScreenHeader';
 import { TouchableOpacity } from '../components/Touchable';

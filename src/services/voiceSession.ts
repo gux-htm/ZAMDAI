@@ -5,7 +5,7 @@ import {
   speechMayPlay,
   type VoiceSession,
   type VoiceSessionEvent,
-} from '@offgrid/speech';
+} from '@Zamdai/speech';
 import { useAppStore } from '../stores/appStore';
 import { useUiModeStore } from '../stores/uiModeStore';
 import logger from '../utils/logger';
@@ -13,7 +13,7 @@ import logger from '../utils/logger';
 /**
  * The one owner of "what is this voice session doing": listening, speaking, or stopped.
  *
- * The machine is in `@offgrid/speech` because a spoken turn is not a mobile idea - desktop has the
+ * The machine is in `@Zamdai/speech` because a spoken turn is not a mobile idea - desktop has the
  * same three states. This holds the single instance, asks the store which mode is selected, and tells
  * everyone when the state changes.
  *

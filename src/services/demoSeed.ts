@@ -76,9 +76,9 @@ export async function seedDemoData(deps: {
     projects.createProject({
       name: 'Acme Corp pilot',
       description:
-        'Alex at Off Grid AI. Synthetic pilot documents and customer conversations.',
+        'Alex at ZAMDAI. Synthetic pilot documents and customer conversations.',
       systemPrompt:
-        'The user is Alex at Off Grid AI. Use the project documents as your source. Do not invent dates or commitments. Keep replies short.',
+        'The user is Alex at ZAMDAI. Use the project documents as your source. Do not invent dates or commitments. Keep replies short.',
     });
   let chats = 0;
   for (const scene of scenes) {
@@ -237,7 +237,7 @@ export async function seedDemoData(deps: {
 
   const warnings: string[] = [];
   // Use the optional Pro module boundary; free builds keep the core demo only.
-  const pro = require('@offgrid/pro');
+  const pro = require('@Zamdai/pro');
   if (pro?.seedDemoSyncData) {
     try { await pro.seedDemoSyncData(); }
     catch (error) { warnings.push(`Sync demo: ${error instanceof Error ? error.message : String(error)}`); }
@@ -248,7 +248,7 @@ export async function seedDemoData(deps: {
     { title: 'Promises to Sam', text: commitments },
     {
       title: 'Acme pilot brief',
-      text: 'Alex at Off Grid AI is the user. Sam Okafor is the customer contact at Acme Corp. The pilot starts on 14 November with 40 seats. Priya Nair owns the rollout plan. Tom Reyes verifies the gateway policy before kickoff. Alex sends Sam the rollout plan on Friday at 10 AM. The source documents are Acme_rollout_v3.pdf and Pilot_scope.docx. All content is synthetic demo data.',
+      text: 'Alex at ZAMDAI is the user. Sam Okafor is the customer contact at Acme Corp. The pilot starts on 14 November with 40 seats. Priya Nair owns the rollout plan. Tom Reyes verifies the gateway policy before kickoff. Alex sends Sam the rollout plan on Friday at 10 AM. The source documents are Acme_rollout_v3.pdf and Pilot_scope.docx. All content is synthetic demo data.',
     },
   ];
   for (const note of notes) {

@@ -21,7 +21,7 @@ import { QuickSettingsPopover, AttachPickerPopover, type AttachChoice } from './
 import { useKeyboardAwarePopover } from './useKeyboardAwarePopover';
 import { hardwareEnterSends, hardwareKeyboardConnected, insertedLineBreak, lastEnter } from '../../utils/hardwareEnter';
 import { useAppStore } from '../../stores';
-import { modelReadiness, permissionReadiness, type Readiness } from '@offgrid/features';
+import { modelReadiness, permissionReadiness, type Readiness } from '@Zamdai/features';
 import { ReadinessLine } from '../ReadinessLine';
 import { useReadinessAction } from '../../hooks/useReadinessAction';
 import { useMicPermissionDenied } from '../../hooks/useMicPermissionDenied';
@@ -473,7 +473,7 @@ export const ChatInput: React.FC<ChatInputProps> = ({
     setAlertState(
       showAlert(
         'Videos are made on your computer',
-        'Find your computer running Off Grid AI Desktop, and videos are made there.',
+        'Find your computer running ZAMDAI Desktop, and videos are made there.',
         onFindComputer
           ? [
               { text: 'Not now' },
@@ -603,7 +603,7 @@ export const ChatInput: React.FC<ChatInputProps> = ({
           }
         : {
             title: 'Connect a Desktop',
-            body: 'Set up Sync and connect Off Grid AI Desktop to use Web Use and Computer Use.',
+            body: 'Set up Sync and connect ZAMDAI Desktop to use Web Use and Computer Use.',
             action: 'Set up Sync',
             onPress: onAssistantSetupSync,
           };

@@ -54,7 +54,7 @@ export const HomePicks: React.FC = () => {
               accessibilityRole="button"
               accessibilityLabel={
                 action?.locked
-                  ? `${topic.label}, part of Off Grid AI Pro`
+                  ? `${topic.label}, part of ZAMDAI Pro`
                   : topic.label
               }
             >

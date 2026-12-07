@@ -42,8 +42,8 @@ import {
   toolLimitFinalAnswerInstruction,
   toolPromptChars,
   toolResultCharBudget,
-} from '@offgrid/models';
-import type { ToolCallRecord } from '@offgrid/models';
+} from '@Zamdai/models';
+import type { ToolCallRecord } from '@Zamdai/models';
 const currentMaxToolSteps = (): number => {
   const configured = useAppStore.getState().settings.maxToolCalls;
   return normalizeMaxToolCalls(configured);
@@ -130,7 +130,7 @@ function parseToolCallBody(body: string, idSuffix: number): ToolCall | null {
  * body path so the standard and Gemma parsers can't drift (they did: the Gemma
  * path recovered unquoted keys while the standard path used a raw
  * JSON.parse and silently dropped the call — Q2). Shared with desktop
- * (@offgrid/models). Throws if both attempts fail, so the format detectors keep
+ * (@Zamdai/models). Throws if both attempts fail, so the format detectors keep
  * their try/catch fall-through to the next call format.
  */
 function parseJsonLenient(s: string): any {

@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Image, StyleSheet, Text, View } from 'react-native';
 import RNFS from 'react-native-fs';
 import ViewShot from 'react-native-view-shot';
-import { COLORS_LIGHT } from '@offgrid/design';
+import { COLORS_LIGHT } from '@Zamdai/design';
 import { FONTS } from '../../constants';
 import { registerShareCardRenderer, SHARE_MARK, type ShareCard } from '../../services/shareCard';
 

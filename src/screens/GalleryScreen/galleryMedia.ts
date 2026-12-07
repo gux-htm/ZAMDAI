@@ -36,7 +36,7 @@ export function askDeleteImage(image: GeneratedImage, setAlertState: SetAlert, o
   ]));
 }
 
-/** iOS hands the image to the share sheet; Android copies it to Pictures/OffgridMobile and says where. */
+/** iOS hands the image to the share sheet; Android copies it to Pictures/ZamdaiMobile and says where. */
 export async function saveImage(image: GeneratedImage, setAlertState: SetAlert): Promise<void> {
   try {
     const imagePath = resolveDocumentPath(image.imagePath);
@@ -54,14 +54,14 @@ export async function saveImage(image: GeneratedImage, setAlertState: SetAlert):
         buttonPositive: 'OK',
       }
     );
-    const picturesDir = `${RNFS.ExternalStorageDirectoryPath}/Pictures/OffgridMobile`;
+    const picturesDir = `${RNFS.ExternalStorageDirectoryPath}/Pictures/ZamdaiMobile`;
     if (!(await RNFS.exists(picturesDir))) {
       await RNFS.mkdir(picturesDir);
     }
     const timestamp = new Date().toISOString().replaceAll(/[:.]/g, '-');
     const fileName = `generated_${timestamp}.png`;
     await RNFS.copyFile(imagePath, `${picturesDir}/${fileName}`);
-    setAlertState(showAlert('Image Saved', `Saved to Pictures/OffgridMobile/${fileName}`));
+    setAlertState(showAlert('Image Saved', `Saved to Pictures/ZamdaiMobile/${fileName}`));
   } catch (error: any) {
     setAlertState(showAlert('Error', `Failed to save image: ${error?.message || 'Unknown error'}`));
   }

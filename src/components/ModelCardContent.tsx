@@ -13,12 +13,12 @@ import { triggerHaptic } from '../utils/haptics';
 
 const OFF_GRID_LOGO = require('../assets/logo.png');
 
-/** The app's own mark beside a model Off Grid AI made: small, no words on the row. */
-export const MadeByOffGrid: React.FC = () => (
+/** The app's own mark beside a model ZAMDAI made: small, no words on the row. */
+export const MadeByZamdai: React.FC = () => (
   <Image
     source={OFF_GRID_LOGO}
     style={markStyles.mark}
-    accessibilityLabel="Made by Off Grid AI"
+    accessibilityLabel="Made by ZAMDAI"
     accessibilityRole="image"
     testID="made-by-off-grid"
   />
@@ -123,7 +123,7 @@ export const DenseModelCardContent: React.FC<DenseModelCardContentProps> = ({
     credibilitySource === 'verified-quantizer' || credibilitySource === 'official';
   // Who published a model is shown as one verified mark, not a name on every card.
   const sourceLabels = [
-    credibilitySource && credibilitySource !== 'community' && credibilitySource !== 'offgrid' && !hasVerifiedMark
+    credibilitySource && credibilitySource !== 'community' && credibilitySource !== 'Zamdai' && !hasVerifiedMark
       ? credibilityLabel
       : undefined,
   ].filter((value): value is string => !!value);
@@ -131,7 +131,7 @@ export const DenseModelCardContent: React.FC<DenseModelCardContentProps> = ({
   return (
     <>
       <View style={styles.denseTitleRow}>
-        {credibilitySource === 'offgrid' && <MadeByOffGrid />}
+        {credibilitySource === 'Zamdai' && <MadeByZamdai />}
         {/* The verified mark sits right after the name, so it is in the same place on every row; at the
             row's far edge it moved with whatever the row's action was (screen review). */}
         <Text style={styles.denseName} numberOfLines={1} testID={nameTestID}>{model.name}</Text>
@@ -264,7 +264,7 @@ export const StandardModelCardContent: React.FC<StandardModelCardContentProps> =
         {model.author && model.author !== 'Unknown' && <View style={styles.authorTag}>
           <Text style={styles.authorTagText}>{model.author}</Text>
         </View>}
-        {credibility?.source === 'offgrid' && <MadeByOffGrid />}
+        {credibility?.source === 'Zamdai' && <MadeByZamdai />}
         {credibilityInfo && (credibility?.source === 'official' || credibility?.source === 'verified-quantizer') && (
           <MaterialIcon name="verified" size={14} color={colors.textMuted} accessibilityLabel={credibilityInfo.label} />
         )}

@@ -1,4 +1,4 @@
-import { replyLanguageLine } from '@offgrid/i18n';
+import { replyLanguageLine } from '@Zamdai/i18n';
 import { APP_CONFIG, PREVIOUS_DEFAULT_SYSTEM_PROMPTS } from '../constants';
 
 const hasText = (prompt: string | undefined | null): prompt is string => !!prompt?.trim();

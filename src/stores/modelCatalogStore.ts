@@ -11,18 +11,18 @@ import {
   type CatalogCache,
   type CatalogFetch,
   type MobileCatalogSections,
-} from '@offgrid/models';
+} from '@Zamdai/models';
 import logger from '../utils/logger';
 
 /**
- * The remote recommended-model catalog (OGAM catalog/models.json). A new curated model ships by
+ * The remote recommended-model catalog (ZAMDAI catalog/models.json). A new curated model ships by
  * editing that file, not by releasing the app. The app fetches it only when the person taps "check
  * for new models"; launch reads the copy a previous check saved, never the network. Fetch, validation and the merge rule are the shared
- * package's (@offgrid/models remote-catalog); this store is the phone's ports (fetch, AsyncStorage)
+ * package's (@Zamdai/models remote-catalog); this store is the phone's ports (fetch, AsyncStorage)
  * and the reactive copy screens read. The bundled lists stay the fallback: each one is merged with
  * its remote section through `withRemoteCatalog`, which only adds or replaces by key.
  */
-const CACHE_KEY = '@offgrid/remote-model-catalog';
+const CACHE_KEY = '@Zamdai/remote-model-catalog';
 
 const cache: CatalogCache = {
   read: () => AsyncStorage.getItem(CACHE_KEY),
@@ -79,7 +79,7 @@ function mergeSection<K extends Section>(
   return merged;
 }
 
-const ADDED_KEY = '@offgrid/added-model-catalog';
+const ADDED_KEY = '@Zamdai/added-model-catalog';
 
 /**
  * Keep a model the person found by search, so every list, download and picker that reads this

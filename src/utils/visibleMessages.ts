@@ -1,4 +1,4 @@
-import { chatListPreviewLine } from '@offgrid/sync';
+import { chatListPreviewLine } from '@Zamdai/sync';
 import type { Message } from '../types';
 
 /**

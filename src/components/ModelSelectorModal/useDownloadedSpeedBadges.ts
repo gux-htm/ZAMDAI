@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { CATALOG, mtpHeadForPrimaryFile, parseMoeParams } from '@offgrid/models';
+import { CATALOG, mtpHeadForPrimaryFile, parseMoeParams } from '@Zamdai/models';
 import { modelSupportsMtp } from '../../services/mtpDetection';
 import logger from '../../utils/logger';
 import type { DownloadedModel } from '../../types';

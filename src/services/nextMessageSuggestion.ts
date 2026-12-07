@@ -3,7 +3,7 @@ import {
   NEXT_MESSAGE_MAX_TOKENS,
   suggestionAfterThought,
   suggestionMessages,
-} from '@offgrid/models';
+} from '@Zamdai/models';
 import { useAppStore } from '../stores/appStore';
 import { useChatStore } from '../stores/chatStore';
 import { useNextMessageStore } from '../stores/nextMessageStore';
@@ -18,7 +18,7 @@ import {
 } from './engines';
 
 /**
- * The suggested next message after a reply (shared request and cleanup: @offgrid/models
+ * The suggested next message after a reply (shared request and cleanup: @Zamdai/models
  * chat-next-message). It runs on the active text engine once the reply is saved, never while a reply
  * is being written, and stops the moment the person types or sends, so it never holds up their turn.
  */

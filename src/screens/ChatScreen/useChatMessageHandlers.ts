@@ -1,4 +1,4 @@
-import { modelReadiness } from '@offgrid/features';
+import { modelReadiness } from '@Zamdai/features';
 import { readinessAlert } from './readinessAlert';
 import { Dispatch, SetStateAction } from 'react';
 import { showAlert, AlertState } from '../../components';

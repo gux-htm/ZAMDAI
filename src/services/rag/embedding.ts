@@ -12,7 +12,7 @@ const EMBEDDING_MODEL_FILENAME = 'all-MiniLM-L6-v2-Q8_0.gguf';
 const EMBEDDING_DIMENSION = 384;
 const EMBEDDING_CTX_SIZE = 512;
 /**
- * The shortest model context that holds a document chunk (@offgrid/rag CHUNK_CHARS: ~220 tokens, sized for
+ * The shortest model context that holds a document chunk (@Zamdai/rag CHUNK_CHARS: ~220 tokens, sized for
  * MiniLM's 256). XLM-R encoders such as Multilingual MiniLM declare 511 (514 positions less the padding
  * offset), so a 512 floor refused them.
  */
@@ -303,7 +303,7 @@ class EmbeddingService {
           { ms: EMBEDDING_LOAD_TIMEOUT_MS, message: 'Embedding benchmark load timed out', onOrphan: orphan => { (orphan as LlamaContext)?.release?.().catch(() => {}); } },
         ) as LlamaContext;
         const started = Date.now();
-        const result = await context.embedding('Off Grid AI keeps your documents on your device.');
+        const result = await context.embedding('ZAMDAI keeps your documents on your device.');
         return { ms: Date.now() - started, vector: result.embedding };
       } catch (error) {
         logger.warn(`[Embedding] ${place} benchmark failed`, error);

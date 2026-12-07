@@ -6,7 +6,7 @@ import Icon from 'react-native-vector-icons/Feather';
 import {
   projectPersonalMeshActivationFailure,
   type PersonalMeshActivationFailureProjection,
-} from '@offgrid/sync';
+} from '@Zamdai/sync';
 import { useTheme, useThemedStyles } from '../../theme';
 import type { ThemeColors, ThemeShadows } from '../../theme';
 import { SPACING, TYPOGRAPHY } from '../../constants';

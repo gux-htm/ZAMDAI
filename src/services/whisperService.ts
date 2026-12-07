@@ -12,7 +12,7 @@ import {
   fromRealtimeSlices,
   liveTranscriptText,
   type LiveTranscript,
-} from '@offgrid/speech';
+} from '@Zamdai/speech';
 import * as whisperModelFiles from './whisperModelFiles';
 import { whisperDecodeOptions } from './whisperDecodeOptions';
 import { RealtimeStartBarrier } from './realtimeStartBarrier';
@@ -365,7 +365,7 @@ class WhisperService {
       }
 
       // The live preview, slice by slice. whisper.rn transcribes the speech in slices and re-sends a
-      // slice as it grows; @offgrid/speech turns that into one transcript (earlier slices settled,
+      // slice as it grows; @Zamdai/speech turns that into one transcript (earlier slices settled,
       // the newest a guess) so the phone and the desktop show and keep words the same way.
       const slices = new Map<number, string>();
       const preview = () => liveTranscriptText(fromRealtimeSlices(slices));

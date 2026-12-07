@@ -10,7 +10,7 @@
  * Every row is gated on a REGISTERED screen (`useHasRegisteredScreen`), so a build without a surface
  * never advertises it and there are no dead ends.
  */
-import { FEATURE_NAMES } from '@offgrid/features';
+import { FEATURE_NAMES } from '@Zamdai/features';
 import React from 'react';
 import { Text, View } from 'react-native';
 import { TouchableOpacity } from '../../components/Touchable';

@@ -297,7 +297,7 @@ async function startBgDownload(opts: StartBgDownloadOpts): Promise<BackgroundDow
   const modelKey = makeModelKey(modelId, file.name);
 
   const needsMmProj = !!(file.mmProjFile && mmProjLocalPath && !mmProjExists);
-  const skipSizeValidation = modelId.startsWith('offgrid/');
+  const skipSizeValidation = modelId.startsWith('Zamdai/');
   const metadataObj: Record<string, unknown> = {};
   if (needsMmProj) {
     metadataObj.mmProjFileName = mmProjLocalName(file.name, file.mmProjFile?.name);

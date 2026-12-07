@@ -1,4 +1,4 @@
-import { modelReadiness } from '@offgrid/features';
+import { modelReadiness } from '@Zamdai/features';
 import { ReadinessLine } from '../components/ReadinessLine';
 import { useReadinessAction } from '../hooks/useReadinessAction';
 import { deleteChatImages, imagesNotDeletedAlert } from '../services/chatImageCleanup';

@@ -3,9 +3,9 @@
  * app settings or backups. One item per provider, so switching providers keeps each key.
  */
 import * as Keychain from 'react-native-keychain';
-import { webSearchKeyName, type WebSearchProviderId } from '@offgrid/models';
+import { webSearchKeyName, type WebSearchProviderId } from '@Zamdai/models';
 
-const KEYCHAIN_SERVICE = 'ai.offgridmobile.websearch';
+const KEYCHAIN_SERVICE = 'ai.Zamdaimobile.websearch';
 
 const serviceFor = (provider: WebSearchProviderId) => `${KEYCHAIN_SERVICE}.${provider}`;
 

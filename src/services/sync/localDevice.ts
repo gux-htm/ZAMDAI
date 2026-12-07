@@ -1,4 +1,4 @@
-// Local device DISPLAY facts for @offgrid/sync: a human name and the platform tag.
+// Local device DISPLAY facts for @Zamdai/sync: a human name and the platform tag.
 //
 // This module deliberately does NOT own the device id. The canonical installation identity is the
 // protected fingerprint, and it is attached in exactly ONE place - private Pro's
@@ -8,7 +8,7 @@
 // twice and its records are attributed to a device that is not in any roster.
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import DeviceInfo from 'react-native-device-info';
-import type { DeviceInfo as SyncDeviceInfo } from '@offgrid/sync';
+import type { DeviceInfo as SyncDeviceInfo } from '@Zamdai/sync';
 import { currentPlatform } from './nativeSync';
 
 /**
@@ -17,10 +17,10 @@ import { currentPlatform } from './nativeSync';
  * Read-only from here on: it exists solely so a persisted op-log can be remapped onto the canonical
  * identity once, after which it is cleared. Never write this key again.
  */
-const LEGACY_DEVICE_ID_KEY = '@offgrid/sync/deviceId';
-const DEVICE_NAME_KEY = '@offgrid/sync/deviceName';
+const LEGACY_DEVICE_ID_KEY = '@Zamdai/sync/deviceId';
+const DEVICE_NAME_KEY = '@Zamdai/sync/deviceName';
 const MAX_DEVICE_NAME_LENGTH = 64;
-const DEFAULT_DEVICE_NAME = 'Off Grid AI Device';
+const DEFAULT_DEVICE_NAME = 'ZAMDAI Device';
 
 /** Every local device fact EXCEPT its identity. The fingerprint owner supplies the id. */
 export type LocalDeviceProfile = Omit<SyncDeviceInfo, 'id'>;

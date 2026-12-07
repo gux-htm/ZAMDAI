@@ -341,7 +341,7 @@ export const useRemoteServerStore = create<RemoteServerState>()(
                   ? {
                     ...candidate,
                     mediaModels:
-                      result.modelManagement === 'offgrid-desktop-v1'
+                      result.modelManagement === 'Zamdai-desktop-v1'
                         ? result.mediaModels
                         : {
                             ...result.mediaModels,
@@ -355,7 +355,7 @@ export const useRemoteServerStore = create<RemoteServerState>()(
                   }
                   : candidate,
               ),
-              ...(result.modelManagement === 'offgrid-desktop-v1'
+              ...(result.modelManagement === 'Zamdai-desktop-v1'
                 ? {
                     ...(state.activeServerId === serverId
                       ? { activeRemoteTextModelId: result.mediaModels?.text ?? null }

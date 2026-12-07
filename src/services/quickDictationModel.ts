@@ -1,5 +1,5 @@
-import { activeLocale } from '@offgrid/i18n';
-import { whisperModelFor } from '@offgrid/speech';
+import { activeLocale } from '@Zamdai/i18n';
+import { whisperModelFor } from '@Zamdai/speech';
 
 /**
  * The Whisper model the mic's one-tap download offers: English-only for an English app, multilingual

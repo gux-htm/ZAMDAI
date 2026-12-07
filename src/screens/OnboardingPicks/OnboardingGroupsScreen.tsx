@@ -1,6 +1,6 @@
 /**
  * Onboarding step 1: what do you want to do? Pick any group. The groups come from
- * @offgrid/features; the picks are kept in the app store, so a restart resumes with them.
+ * @Zamdai/features; the picks are kept in the app store, so a restart resumes with them.
  */
 import React, { useEffect } from 'react';
 import { Text, View } from 'react-native';
@@ -11,7 +11,7 @@ import {
   partsFor,
   tierOf,
   toggleGroupPick,
-} from '@offgrid/features';
+} from '@Zamdai/features';
 import { AliveScreen } from '../../components/AliveScreen';
 import { Button } from '../../components/Button';
 import { useThemedStyles } from '../../theme';
@@ -60,7 +60,7 @@ export const OnboardingGroupsScreen: React.FC<Props> = ({ navigation }) => {
         }
         pictureIds={pickedTopics(picks)}
       >
-        <Text style={styles.eyebrow}>Off Grid AI · Setup</Text>
+        <Text style={styles.eyebrow}>ZAMDAI · Setup</Text>
         <Text style={styles.title}>What do you want to do?</Text>
         <Text style={styles.description}>
           Pick any. Next you choose the details.

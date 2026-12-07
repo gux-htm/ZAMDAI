@@ -5,7 +5,7 @@ import { TouchableOpacity } from '../../components/Touchable';
 import { LoadingDots } from '../../components/LoadingDots';
 import Icon from 'react-native-vector-icons/Feather';
 import MaterialIcon from 'react-native-vector-icons/MaterialIcons';
-import { determineCredibility } from '@offgrid/models';
+import { determineCredibility } from '@Zamdai/models';
 import { ModelCard } from '../../components';
 import { GROUPED_CARD_ROW } from '../../components/ListGroup';
 import { ModelGrid } from '../../components/ModelGrid';
@@ -23,7 +23,7 @@ import { ImagePicksRow, imagePicks, imageFamilyName } from './ImagePicksRow';
 import { ImageFilterBar } from './ImageFilterBar';
 import { BackendFilter, ImageFilterDimension } from './types';
 import { formatBytes, getImageModelCompatibility, hfModelToDescriptor } from './utils';
-import { standardImageModelDefaults } from '@offgrid/models';
+import { standardImageModelDefaults } from '@Zamdai/models';
 import { sdCppCpuMinutesPerImage } from '../../services/sdCppPlacement';
 import { modelDownloadService } from '../../services/modelDownloadService';
 import { uniformDownloadId } from '../../services/modelDownloadService/uniformId';
@@ -85,7 +85,7 @@ export const ImageModelCardItem: React.FC<ImageModelCardProps> = ({
   const isDownloaded = useAppStore(s => s.downloadedImageModels.some(d => d.id === model.id));
   const isActiveModel = useAppStore(s => s.activeImageModelId === model.id);
   const authorLabel = model._coreml ? 'Core ML' : imageBackendLabel(model.backend);
-  // Who publishes the files (the repo's owner), as on the Text and Video tabs: Off Grid AI's
+  // Who publishes the files (the repo's owner), as on the Text and Video tabs: ZAMDAI's
   // own builds carry its mark.
   const source = determineCredibility((model.repo ?? '').split('/')[0] ?? '');
   const variantSuffix = model.variant ? ` \u00B7 ${getVariantLabel(model.variant)}` : '';

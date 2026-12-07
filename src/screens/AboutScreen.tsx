@@ -31,7 +31,7 @@ export const AboutScreen: React.FC = () => {
         {/* App identity */}
         <View style={styles.heroSection}>
           <Image source={require('../assets/logo.png')} style={staticStyles.appIcon} />
-          <Text style={styles.appName}>Off Grid AI</Text>
+          <Text style={styles.appName}>ZAMDAI</Text>
           <Text style={styles.version}>Version {appVersion()}</Text>
           <Text style={styles.description}>
             Local AI that runs entirely on your phone. Your chats and files never leave your device.
@@ -83,7 +83,7 @@ export const AboutScreen: React.FC = () => {
 };
 
 const staticStyles = StyleSheet.create({
-  appIcon: { width: 72, height: 72, borderRadius: 16, marginBottom: SPACING.md },
+  appIcon: { width: 72, height: 72, borderRadius: 20, marginBottom: SPACING.md },
 });
 
 const createStyles = (colors: ThemeColors, _shadows: ThemeShadows) => ({
@@ -145,7 +145,7 @@ const createStyles = (colors: ThemeColors, _shadows: ThemeShadows) => ({
   navItemIcon: {
     width: 28,
     height: 28,
-    borderRadius: 6,
+    borderRadius: 10,
     alignItems: 'center' as const,
     justifyContent: 'center' as const,
     marginRight: SPACING.md,

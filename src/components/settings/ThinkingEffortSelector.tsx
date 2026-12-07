@@ -3,7 +3,7 @@
  *
  * Not a setting of its own: each level is the model's thinking switch plus its thinking budget, the
  * same two values the quick Thinking toggle and Thinking budget use, and the level is read back from
- * them. The levels are the ones this model takes (shared rule in @offgrid/models), and the choice is
+ * them. The levels are the ones this model takes (shared rule in @Zamdai/models), and the choice is
  * kept per model (appStore.thinkingByModel).
  */
 import React from 'react';
@@ -14,7 +14,7 @@ import {
   THINKING_EFFORT_HINTS,
   thinkingEffortsFor,
   type ThinkingEffort,
-} from '@offgrid/models';
+} from '@Zamdai/models';
 import { useAppStore } from '../../stores';
 import { useThinkingSupport } from '../../hooks/useThinkingSupport';
 import { SegmentedRow } from './segmentedRow';

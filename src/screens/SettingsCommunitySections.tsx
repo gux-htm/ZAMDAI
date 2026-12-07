@@ -36,7 +36,7 @@ type CommunityRow = {
 function rateTitle(store: RatingStoreId): string {
   if (store === 'app_store') return 'Rate on the App Store';
   if (store === 'play') return 'Rate on Google Play';
-  return 'Rate Off Grid AI';
+  return 'Rate ZAMDAI';
 }
 
 /** The store that installed the app. Android reads it from the system, so it lands a moment later. */
@@ -70,7 +70,7 @@ export const SettingsCommunitySections: React.FC<
     { key: 'slack', icon: <IconMC name="slack" size={16} color={colors.textSecondary} />, title: 'Join the Slack community', desc: 'Get help fast and try things early', onPress: () => Linking.openURL(SLACK_INVITE_URL), testID: 'join-slack' },
     { key: 'github', icon: <Icon name="star" size={16} color={colors.textSecondary} />, title: 'Star on GitHub', desc: 'Support the open-source project', onPress: () => { githubStarTapped('settings'); Linking.openURL(GITHUB_URL); } },
     { key: 'feedback', icon: <Icon name="mail" size={16} color={colors.textSecondary} />, title: 'Send feedback', desc: 'Report a bug or share an idea', onPress: onSendFeedback },
-    { key: 'rate', icon: <Icon name="thumbs-up" size={16} color={colors.textSecondary} />, title: storeName, desc: 'A rating helps other people find Off Grid AI', onPress: () => rateOnStore() },
+    { key: 'rate', icon: <Icon name="thumbs-up" size={16} color={colors.textSecondary} />, title: storeName, desc: 'A rating helps other people find ZAMDAI', onPress: () => rateOnStore() },
   ];
   return (
     <AnimatedEntry index={7} staggerMs={40} trigger={focusTrigger}>

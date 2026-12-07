@@ -34,7 +34,7 @@ export const VoiceModelsUpsell: React.FC<VoiceModelsUpsellProps> = ({ onGetPro }
       </View>
       <Text style={styles.title}>Voice models</Text>
       <Text style={styles.body}>
-        Off Grid AI Pro adds on-device text-to-speech. The voice model runs in your
+        ZAMDAI Pro adds on-device text-to-speech. The voice model runs in your
         phone's RAM, so what you hear is generated on the device and never sent
         anywhere. Download a voice and the assistant can speak its replies.
       </Text>
@@ -43,7 +43,7 @@ export const VoiceModelsUpsell: React.FC<VoiceModelsUpsellProps> = ({ onGetPro }
         style={styles.desktopLink}
         onPress={() => Linking.openURL(withUtm(OFF_GRID_DESKTOP_URL, 'voice-upsell')).catch(() => {})}
         accessibilityRole="link"
-        accessibilityLabel="Get Off Grid AI Desktop"
+        accessibilityLabel="Get ZAMDAI Desktop"
       >
         <Icon name="monitor" size={14} color={colors.textMuted} />
         <Text style={styles.desktopLinkText}>{OFF_GRID_DESKTOP_BENEFIT}</Text>

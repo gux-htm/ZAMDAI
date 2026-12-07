@@ -16,7 +16,7 @@ type CaptureEvent = { event: string; properties?: Properties };
  * no flags, surveys or remote settings, so the client skips the request: the only requests it
  * makes are event batches.
  */
-class OffGridPostHog extends PostHog {
+class ZamdaiPostHog extends PostHog {
   reloadRemoteConfigAsync(): Promise<undefined> {
     return Promise.resolve(undefined);
   }
@@ -50,7 +50,7 @@ function appProperties<T extends { $locale?: string | null; $timezone?: string |
 }
 
 export function createAnalyticsClient(options: AnalyticsClientOptions): AnalyticsClient {
-  const posthog = new OffGridPostHog(POSTHOG_API_KEY, {
+  const posthog = new ZamdaiPostHog(POSTHOG_API_KEY, {
     host: POSTHOG_HOST,
     persistence: 'file',
     // The app's own AsyncStorage, named explicitly rather than discovered as an optional peer.

@@ -1,4 +1,4 @@
-import { modelReadiness } from '@offgrid/features';
+import { modelReadiness } from '@Zamdai/features';
 import { ReadinessCard } from '../../components/ReadinessLine';
 import { useReadinessAction } from '../../hooks/useReadinessAction';
 import { useTextModelReadiness } from '../../hooks/useTextModelReadiness';
@@ -361,7 +361,7 @@ export const ImageViewerModal: React.FC<{
   viewerImageUri: string | null;
   onClose: () => void;
   onSave: () => void;
-  /** Shares the picture with the Off Grid AI mark through the system share sheet. */
+  /** Shares the picture with the ZAMDAI mark through the system share sheet. */
   onShare?: () => void;
   /** A generated picture can be reported (Play AI-generated content policy). */
   onReport?: () => void;

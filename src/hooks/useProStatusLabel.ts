@@ -8,7 +8,7 @@ import {
 } from '../services/proLicenseService';
 
 /**
- * Label for the Settings "Off Grid AI PRO" row: the upsell line when not Pro, or
+ * Label for the Settings "ZAMDAI PRO" row: the upsell line when not Pro, or
  * the subscription status (a renewing tier shows its date; a one-time tier shows
  * "<Tier> · active") when Pro.
  */

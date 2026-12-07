@@ -1,6 +1,6 @@
 import React from 'react';
-import { FEATURE_NAMES } from '@offgrid/features';
-import { WEB_SEARCH_PROVIDERS } from '@offgrid/models';
+import { FEATURE_NAMES } from '@Zamdai/features';
+import { WEB_SEARCH_PROVIDERS } from '@Zamdai/models';
 import { AppSwitch } from '../../components/AppSwitch';
 import { View, Text, StyleSheet } from 'react-native';
 import { ScrollView } from '../../components/ScrollView';

@@ -1,8 +1,8 @@
 import React from 'react';
-import { REASONING_BUDGET_AUTO, thinkingEffortOf, thinkingEffortsFor } from '@offgrid/models';
+import { REASONING_BUDGET_AUTO, thinkingEffortOf, thinkingEffortsFor } from '@Zamdai/models';
 import { useThinkingSupport } from '../../hooks/useThinkingSupport';
 import { thinkingBudgetSteps } from '../settings/textGenAdvancedSections';
-import { FEATURE_NAMES } from '@offgrid/features';
+import { FEATURE_NAMES } from '@Zamdai/features';
 import { View, Text, StyleSheet, Modal, TouchableWithoutFeedback, Dimensions } from 'react-native';
 import { TouchableOpacity } from '../Touchable';
 import Icon from 'react-native-vector-icons/Feather';

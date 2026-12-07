@@ -1,8 +1,8 @@
-import { activeLocale, t } from '@offgrid/i18n';
-import { modelReadiness } from '@offgrid/features';
+import { activeLocale, t } from '@Zamdai/i18n';
+import { modelReadiness } from '@Zamdai/features';
 import { readinessAlert } from './readinessAlert';
 import { videoSeam } from '../../bootstrap/videoSeam';
-import { mediaStyle } from '@offgrid/models';
+import { mediaStyle } from '@Zamdai/models';
 import { adoptDraftStyles, chatStyleId } from '../../stores/mediaStyleStore';
 import type {
   MediaStyleIds,
@@ -70,7 +70,7 @@ import {
   imagesNotDeletedAlert,
 } from '../../services/chatImageCleanup';
 import { ModelReadyOutcome, ensureReadyOrAlert } from './modelReadiness';
-import { describeTurnStatus } from '@offgrid/rag/documents';
+import { describeTurnStatus } from '@Zamdai/rag/documents';
 import {
   prepareTurnDocuments,
   turnSources,

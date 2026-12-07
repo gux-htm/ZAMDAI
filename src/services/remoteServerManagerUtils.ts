@@ -13,9 +13,9 @@ import { providerRegistry } from './providers/registry';
 import { capabilitiesUnknown } from '../stores/remoteModelCapabilities';
 import logger from '../utils/logger';
 import { remoteAuthorizationHeaders } from './remoteTransportPolicy';
-import { activateOffGridDesktopModel } from './offGridDesktopModels';
+import { activateZamdaiDesktopModel } from './ZamdaiDesktopModels';
 
-const KEYCHAIN_SERVICE = 'ai.offgridmobile.servers';
+const KEYCHAIN_SERVICE = 'ai.Zamdaimobile.servers';
 
 // ---------------------------------------------------------------------------
 // Keychain helpers
@@ -112,10 +112,10 @@ export async function setActiveRemoteTextModelImpl(
   const configuredServer = store.getServerById(serverId);
   if (!configuredServer) throw new Error(`Server not found: ${serverId}`);
   const desktopManaged =
-    configuredServer.modelManagement === 'offgrid-desktop-v1';
+    configuredServer.modelManagement === 'Zamdai-desktop-v1';
   const confirmedState =
     desktopManaged
-      ? await activateOffGridDesktopModel(
+      ? await activateZamdaiDesktopModel(
           {
             ...configuredServer,
             apiKey: (await getApiKeyImpl(serverId)) ?? undefined,

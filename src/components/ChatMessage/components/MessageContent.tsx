@@ -1,6 +1,6 @@
 import React, { useCallback, useMemo } from 'react';
 import { View, Text } from 'react-native';
-import { splitCitations } from '@offgrid/rag/documents';
+import { splitCitations } from '@Zamdai/rag/documents';
 import { ThinkingIndicator } from '../../ThinkingIndicator';
 import { MarkdownText } from '../../MarkdownText';
 import { BlinkingCursor } from './BlinkingCursor';
@@ -8,7 +8,7 @@ import { ThinkingBlock } from './ThinkingBlock';
 import type { ParsedContent } from '../types';
 import type { DocumentCitation } from '../../../types';
 
-const CITATION_SCHEME = 'offgrid-doc:';
+const CITATION_SCHEME = 'Zamdai-doc:';
 
 /** `[S#]` tags become page links ("p. 214") that open the cited page; unknown tags are dropped. */
 function citedMarkdown(text: string, sources: DocumentCitation[]): string {

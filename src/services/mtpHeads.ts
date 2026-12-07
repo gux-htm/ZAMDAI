@@ -1,9 +1,9 @@
 import RNFS from 'react-native-fs';
-import { mtpHeadForPrimaryFile, type MtpHeadFile } from '@offgrid/models';
+import { mtpHeadForPrimaryFile, type MtpHeadFile } from '@Zamdai/models';
 
 /**
  * MTP heads published as a separate GGUF beside a model. Which head belongs to which model is the
- * shared catalog fact (@offgrid/models); this is the phone's IO: where the head lives (next to its
+ * shared catalog fact (@Zamdai/models); this is the phone's IO: where the head lives (next to its
  * model, so deleting the model's folder takes it too) and whether it is installed. The download is
  * in mtpHeadDownload, so loading a model never pulls in the download code.
  */

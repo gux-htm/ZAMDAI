@@ -1,4 +1,4 @@
-// react-native-zeroconf ships no types. We only use it through @offgrid/sync's RnZeroconf
+// react-native-zeroconf ships no types. We only use it through @Zamdai/sync's RnZeroconf
 // structural interface (nativeSync.ts casts to it), so a minimal ambient declaration is enough.
 declare module 'react-native-zeroconf' {
   export default class Zeroconf {

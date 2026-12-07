@@ -30,13 +30,13 @@ export function endpoint(server: RemoteServer, path: string): string {
 
 /** HTTP refusals and completed Desktop jobs use the same memory-override contract. */
 function throwRemoteError(detail: string, message: string): never {
-  const marker = 'OFFGRID_IMAGE_MEMORY_LIMIT:';
+  const marker = 'Zamdai_IMAGE_MEMORY_LIMIT:';
   let code: unknown;
   try {
     const body = JSON.parse(detail) as { error?: { code?: unknown }; code?: unknown };
     code = body.error?.code ?? body.code;
   } catch { /* Plain-text failures can still carry the memory marker. */ }
-  if (code === 'OFFGRID_IMAGE_MEMORY_LIMIT' || message.includes(marker)) {
+  if (code === 'Zamdai_IMAGE_MEMORY_LIMIT' || message.includes(marker)) {
     throw Object.assign(new OverridableMemoryError(message.replace(marker, '').trim()), { remote: true });
   }
   throw new Error(message);
@@ -156,7 +156,7 @@ export const remoteMediaRuntime = {
     options: RemoteMediaRequestOptions = {},
   ): Promise<RemoteImageResult> {
     const openRouter = new URL(server.endpoint).hostname === 'openrouter.ai';
-    const desktop = server.modelManagement === 'offgrid-desktop-v1';
+    const desktop = server.modelManagement === 'Zamdai-desktop-v1';
     type ImagePayload = { data?: Array<{ b64_json?: string; url?: string }> };
     if (options.signal?.aborted) throw new Error('Remote request cancelled');
     const submission = request(

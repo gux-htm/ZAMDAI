@@ -1,4 +1,4 @@
-import { CATALOG, type MobileTextCatalogModel, type ModelEntry } from '@offgrid/models';
+import { CATALOG, type MobileTextCatalogModel, type ModelEntry } from '@Zamdai/models';
 import { textModelBudget } from '../services/memoryBudget';
 import { registerBundledCatalog } from '../stores/modelCatalogStore';
 import { engineLoadsCatalogModel } from '../services/llamaEngineSupport';
@@ -16,7 +16,7 @@ export const MODEL_RECOMMENDATIONS = {
   ],
 };
 
-// The phone's curated chat models are the shared catalog's (@offgrid/models): one list for every
+// The phone's curated chat models are the shared catalog's (@Zamdai/models): one list for every
 // app. Kept in the shape the phone's screens read. A model replaced by a newer one, or one this
 // engine's llama.cpp build cannot load, is not offered; an installed one keeps working, because
 // names and files are looked up in the full catalog.

@@ -1,5 +1,5 @@
 // Composition root for documents on the phone (chat attachments and project knowledge bases): the
-// shared ingest and turn services (@offgrid/rag/documents) wired to phone adapters. No rules live
+// shared ingest and turn services (@Zamdai/rag/documents) wired to phone adapters. No rules live
 // here; they are shared with desktop.
 
 import {
@@ -8,7 +8,7 @@ import {
   estimateTokens,
   type DocumentSource,
   type Scheduler,
-} from '@offgrid/rag/documents';
+} from '@Zamdai/rag/documents';
 import { useChatStore } from '../../stores/chatStore';
 import logger from '../../utils/logger';
 import { HOOKS, registerHook } from '../../bootstrap/hookRegistry';

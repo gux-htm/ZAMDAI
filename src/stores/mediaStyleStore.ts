@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import type { MediaStyleKind } from '@offgrid/models';
+import type { MediaStyleKind } from '@Zamdai/models';
 import { createHydrationGatedStorage } from '../utils/hydrationGatedStorage';
 
 type ChatStyles = Partial<Record<MediaStyleKind, string>>;
@@ -34,7 +34,7 @@ export const useMediaStyleStore = create<MediaStyleState>()(
         }),
     }),
     {
-      name: 'offgrid-media-styles',
+      name: 'Zamdai-media-styles',
       storage: mediaStyleStorage.storage,
       onRehydrateStorage: mediaStyleStorage.onRehydrateStorage(),
       merge: mediaStyleStorage.merge<MediaStyleState>(),

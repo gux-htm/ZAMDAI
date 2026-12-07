@@ -13,8 +13,8 @@ import type {
   SyncConnection,
   SyncTransportHealthSnapshot,
   TransportBridge,
-} from '@offgrid/sync';
-import type { DiscoveryService } from '@offgrid/sync';
+} from '@Zamdai/sync';
+import type { DiscoveryService } from '@Zamdai/sync';
 
 const PEER_FOUND_EVENT = 'SyncProximityPeerFound';
 const PEER_LOST_EVENT = 'SyncProximityPeerLost';

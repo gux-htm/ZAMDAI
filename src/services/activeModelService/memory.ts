@@ -4,7 +4,7 @@
  */
 
 import { Platform } from 'react-native';
-import { mobileUseMmap } from '@offgrid/models';
+import { mobileUseMmap } from '@Zamdai/models';
 import { DownloadedModel, ONNXImageModel } from '../../types';
 import { readModelFileType, readModelHeader } from '../modelHeader';
 import { buildModelParams } from '../llmHelpers';

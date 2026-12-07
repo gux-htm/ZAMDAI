@@ -99,7 +99,7 @@ const createStyles = (colors: ThemeColors, shadows: ThemeShadows) => ({
   card: {
     paddingHorizontal: SPACING.md,
     paddingVertical: SPACING.xs,
-    borderRadius: 12,
+    borderRadius: 18,
     backgroundColor: colors.surface,
     ...shadows.small,
   },

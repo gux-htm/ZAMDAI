@@ -1,8 +1,8 @@
-import { t } from '@offgrid/i18n';
+import { t } from '@Zamdai/i18n';
 import React from 'react';
 import { View, Text, type StyleProp, type ViewStyle } from 'react-native';
 import Icon from 'react-native-vector-icons/Feather';
-import type { Readiness, ReadinessAction } from '@offgrid/features';
+import type { Readiness, ReadinessAction } from '@Zamdai/features';
 import { Button } from './Button';
 import { useTheme, useThemedStyles } from '../theme';
 import type { ThemeColors } from '../theme';
@@ -11,7 +11,7 @@ import { TYPOGRAPHY, SPACING } from '../constants';
 /**
  * Why a feature cannot run right now, in one line, with its one next step (two when a computer is
  * offline: try again, or get a model here). The words and the step come from the shared readiness
- * rule (@offgrid/features), so every screen and every app says the same thing.
+ * rule (@Zamdai/features), so every screen and every app says the same thing.
  */
 export const ReadinessLine: React.FC<{
   readiness: Readiness;

@@ -14,8 +14,8 @@ import { selectHasProAccess } from '../stores/proAccessSlice';
 export async function loadProFeatures(isPro?: boolean): Promise<boolean> {
   let pro: any;
   try {
-    logger.log('[BOOT-PRO] require(@offgrid/pro)');
-    pro = require('@offgrid/pro');
+    logger.log('[BOOT-PRO] require(@Zamdai/pro)');
+    pro = require('@Zamdai/pro');
   } catch {
     return false; // free / contributor build: package not installed
   }

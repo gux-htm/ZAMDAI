@@ -28,13 +28,13 @@ export interface EnginePack {
 }
 
 // The fork's npm name, and the name its first signed manifests carry.
-const PACKAGES = ['@ogai/llama.rn', '@offgrid/llama.rn'];
+const PACKAGES = ['@ogai/llama.rn', '@Zamdai/llama.rn'];
 const SHA256 = /^[a-f0-9]{64}$/;
 const VERSION = /^[A-Za-z0-9._-]+$/;
 const FILE = /^(?!\/)(?!.*\.\.)[A-Za-z0-9._/-]+$/;
 
 /** Hosts a pack may come from: the signature is the trust, this keeps a signed typo from fetching elsewhere. */
-const PACK_HOSTS = ['mobile-runtime.getoffgridai.co', 'github.com'];
+const PACK_HOSTS = ['mobile-runtime.getZamdaiai.co', 'github.com'];
 
 interface RawPack {
   abi?: unknown;

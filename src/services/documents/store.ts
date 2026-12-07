@@ -1,6 +1,6 @@
 // DocumentIndexStore and KeywordSearchPort for documents attached to chat, on op-sqlite. The same
 // tables and FTS5 keyword search as desktop (desktop/src/main/documents/sqlite-store.ts), so the
-// shared engine (@offgrid/rag/documents) behaves the same on both. FTS5 needs `"op-sqlite":
+// shared engine (@Zamdai/rag/documents) behaves the same on both. FTS5 needs `"op-sqlite":
 // {"fts5": true}` (package.json); without it keyword search returns nothing and vectors still answer.
 
 import { open, type DB } from '@op-engineering/op-sqlite';
@@ -13,7 +13,7 @@ import {
   type KeywordHit,
   type KeywordSearchPort,
   type StoredDocument,
-} from '@offgrid/rag/documents';
+} from '@Zamdai/rag/documents';
 import logger from '../../utils/logger';
 
 /**

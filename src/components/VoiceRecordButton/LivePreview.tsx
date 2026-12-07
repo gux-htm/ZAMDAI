@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Text } from 'react-native';
 import Animated, { FadeIn, FadeOut, useReducedMotion } from 'react-native-reanimated';
-import { EMPTY_LIVE_TRANSCRIPT, liveTranscriptParts, type LiveTranscript } from '@offgrid/speech';
+import { EMPTY_LIVE_TRANSCRIPT, liveTranscriptParts, type LiveTranscript } from '@Zamdai/speech';
 import { whisperService } from '../../services/whisperService';
 import { useThemedStyles } from '../../theme';
 import { createStyles } from './styles';

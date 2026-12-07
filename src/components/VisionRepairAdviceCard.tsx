@@ -124,7 +124,7 @@ const createStyles = (colors: ThemeColors) => ({
     marginHorizontal: SPACING.md,
     marginBottom: SPACING.sm,
     padding: SPACING.md,
-    borderRadius: 8,
+    borderRadius: 14,
     borderWidth: 1,
     borderColor: colors.border,
     backgroundColor: colors.surface,

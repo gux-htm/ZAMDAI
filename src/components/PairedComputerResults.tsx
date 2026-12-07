@@ -2,7 +2,7 @@ import React from 'react';
 import { ActivityIndicator, Text, View } from 'react-native';
 import { TouchableOpacity } from './Touchable';
 import Icon from 'react-native-vector-icons/Feather';
-import { withoutChatsOnDevice, type RemoteSearchOutcome, type RemoteSearchResult } from '@offgrid/rag';
+import { withoutChatsOnDevice, type RemoteSearchOutcome, type RemoteSearchResult } from '@Zamdai/rag';
 import { Button } from './Button';
 import { useTheme, useThemedStyles } from '../theme';
 import type { ThemeColors } from '../theme';
@@ -33,9 +33,9 @@ function problem(
     case 'unauthorized':
       return { line: `${name} didn't accept this phone's key.`, action: 'key' };
     case 'pro-required':
-      return { line: `Searching ${name} needs Off Grid AI Pro on it.`, action: null };
+      return { line: `Searching ${name} needs ZAMDAI Pro on it.`, action: null };
     case 'unsupported':
-      return { line: `Update Off Grid AI on ${name} to search it.`, action: null };
+      return { line: `Update ZAMDAI on ${name} to search it.`, action: null };
     case 'failed':
       return { line: outcome.message, action: 'retry' };
   }

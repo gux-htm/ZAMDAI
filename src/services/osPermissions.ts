@@ -5,7 +5,7 @@
  */
 import { Linking, PermissionsAndroid, Platform, type Permission } from 'react-native';
 import { Camera } from 'react-native-vision-camera';
-import type { PermissionKind, PermissionStatus } from '@offgrid/features';
+import type { PermissionKind, PermissionStatus } from '@Zamdai/features';
 import { isMicPermissionDenied, noteMicPermissionRefused } from './micPermission';
 import logger from '../utils/logger';
 

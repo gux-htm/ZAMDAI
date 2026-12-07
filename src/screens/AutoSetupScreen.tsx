@@ -31,7 +31,7 @@ import { useTheme, useThemedStyles } from '../theme';
 import type { ThemeColors, ThemeShadows } from '../theme';
 import { useGetPro } from '../hooks/useGetPro';
 import { takeChatModelOnHand, useChatModelOnHand } from '../services/arrivingChatModel';
-import { t } from '@offgrid/i18n';
+import { t } from '@Zamdai/i18n';
 import { PickedChips } from './OnboardingPicks/PickedChips';
 import { PicksBody } from './OnboardingPicks/PicksBody';
 import { pickedTopics } from '../services/onboardingPicks';
@@ -72,9 +72,9 @@ export const AutoSetupScreen: React.FC<Props> = ({
   // What was picked in onboarding: the wide window shows pictures of it beside the choices.
   const picks = useAppStore(s => s.onboardingPicks);
   const VoiceIndicator = useSlot(SLOTS.autoSetupVoiceIndicator);
-  // A paired Off Grid AI Desktop makes videos for a phone that cannot run a video model itself.
+  // A paired ZAMDAI Desktop makes videos for a phone that cannot run a video model itself.
   const pairedComputer = useRemoteServerStore(state =>
-    state.servers.find(server => server.modelManagement === 'offgrid-desktop-v1'),
+    state.servers.find(server => server.modelManagement === 'Zamdai-desktop-v1'),
   );
   const [expandedTier, setExpandedTier] = useState<AutoSetupTier | null>(
     () => session.snapshot().selectedTier,

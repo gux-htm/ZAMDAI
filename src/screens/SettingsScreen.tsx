@@ -16,7 +16,7 @@ import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { BottomTabNavigationProp } from '@react-navigation/bottom-tabs';
 import { createStyles } from './SettingsScreen.styles';
 import { SettingsAppearanceRow } from './SettingsAppearanceRow';
-import { activeLocale, t } from '@offgrid/i18n';
+import { activeLocale, t } from '@Zamdai/i18n';
 import { SettingsCommunitySections } from './SettingsCommunitySections';
 import { SettingsAnalyticsSection } from './SettingsAnalyticsSection';
 import { SettingsFeatureSwitchesSection } from './SettingsFeatureSwitchesSection';
@@ -113,7 +113,7 @@ export const SettingsScreen: React.FC = () => {
       ? `Device: ${deviceInfo.deviceModel} (${deviceInfo.systemName} ${deviceInfo.systemVersion})`
       : 'Device: Unknown';
 
-    const subject = `[Feedback] Off Grid AI v${appVersion()}`;
+    const subject = `[Feedback] ZAMDAI v${appVersion()}`;
     const body =
       `Hi,\n\n[Describe your feedback or issue here]\n\n` +
         `---\n` +
@@ -315,13 +315,13 @@ export const SettingsScreen: React.FC = () => {
               onPress={() => getPro('settings')}
               activeOpacity={0.75}
               accessibilityRole="button"
-              accessibilityLabel={`Off Grid AI Pro. ${proStatusLabel}`}
+              accessibilityLabel={`ZAMDAI Pro. ${proStatusLabel}`}
             >
               <View style={styles.navItemIcon}>
                 <IconMC name="crown" size={16} color={colors.textSecondary} />
               </View>
               <View style={styles.navItemContent}>
-                <Text style={styles.navItemTitle}>Off Grid AI Pro</Text>
+                <Text style={styles.navItemTitle}>ZAMDAI Pro</Text>
                 <Text style={styles.navItemDesc}>{proStatusLabel}</Text>
               </View>
               <Icon name="chevron-right" size={16} color={colors.textMuted} />
@@ -372,7 +372,7 @@ export const SettingsScreen: React.FC = () => {
           </View>
         </AnimatedEntry>
 
-        {/* Pro feature sections registered at runtime by @offgrid/pro */}
+        {/* Pro feature sections registered at runtime by @Zamdai/pro */}
         {settingsSections.map((Section, i) => (
           <Section key={Section.displayName ?? String(i)} />
         ))}

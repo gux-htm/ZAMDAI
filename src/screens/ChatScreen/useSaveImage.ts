@@ -24,8 +24,8 @@ export async function saveImageToGallery(
     }
     const sourcePath = viewerImageUri.replace('file://', '');
     const picturesDir = Platform.OS === 'android'
-      ? `${RNFS.ExternalStorageDirectoryPath}/Pictures/OffgridMobile`
-      : `${RNFS.DocumentDirectoryPath}/OffgridMobile_Images`;
+      ? `${RNFS.ExternalStorageDirectoryPath}/Pictures/ZamdaiMobile`
+      : `${RNFS.DocumentDirectoryPath}/ZamdaiMobile_Images`;
     if (!(await RNFS.exists(picturesDir))) {
       await RNFS.mkdir(picturesDir);
     }
@@ -35,7 +35,7 @@ export async function saveImageToGallery(
     setAlertState(showAlert(
       'Image Saved',
       Platform.OS === 'android'
-        ? `Saved to Pictures/OffgridMobile/${fileName}`
+        ? `Saved to Pictures/ZamdaiMobile/${fileName}`
         : `Saved to ${fileName}`,
     ));
   } catch (error: any) {

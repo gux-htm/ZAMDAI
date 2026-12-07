@@ -3,7 +3,7 @@ import {
   DEFAULT_FEATURE_SWITCHES,
   FEATURE_NAMES,
   type FeatureSwitches,
-} from '@offgrid/features';
+} from '@Zamdai/features';
 import {
   AppState,
   StyleSheet,
@@ -22,7 +22,7 @@ import type { ThemeColors } from '../../../theme';
 import { cardSurface } from '../../../theme/surface';
 import { SPACING, TYPOGRAPHY } from '../../../constants';
 import { useWideLayout } from '../../../hooks/useWideLayout';
-import { boostPromoCopy } from '@offgrid/models';
+import { boostPromoCopy } from '@Zamdai/models';
 
 const BOOST_COPY = boostPromoCopy('phone');
 
@@ -35,7 +35,7 @@ export interface ShowcaseFeature {
   line: string;
   /** Part of Pro: the card says so, and opens Pro for someone without it. */
   pro?: boolean;
-  /** Lives in Off Grid AI Desktop: the card says so, and opens the Mac app's page. */
+  /** Lives in ZAMDAI Desktop: the card says so, and opens the Mac app's page. */
   mac?: boolean;
   onPress: () => void;
 }
@@ -94,7 +94,7 @@ const SWITCHED_BY: Record<string, keyof FeatureSwitches> = {
 };
 
 /**
- * Everything Off Grid AI does, free and Pro side by side, in the words of what you get. Home is the
+ * Everything ZAMDAI does, free and Pro side by side, in the words of what you get. Home is the
  * one place Pro is offered (brand Mobile profile), so a Pro card opens Pro for someone without it.
  * What you have not tried comes first.
  */
@@ -205,7 +205,7 @@ export function showcaseFeatures(
       pro: true,
       tried: false,
       title: 'Clearer writing in any app.',
-      line: 'Share your text to Off Grid AI. It comes back better.',
+      line: 'Share your text to ZAMDAI. It comes back better.',
       onPress: open.improve,
     },
     {
@@ -243,7 +243,7 @@ export function showcaseFeatures(
       pro: true,
       tried: false,
       title: 'Meetings, written up for you.',
-      line: 'With Off Grid AI on your Mac: recorded and written up there.',
+      line: 'With ZAMDAI on your Mac: recorded and written up there.',
       onPress: open.desktop,
     },
     {

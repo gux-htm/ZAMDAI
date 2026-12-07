@@ -1,5 +1,5 @@
 import { useCallback, useMemo, useState } from 'react';
-import { modelReadiness, type Readiness } from '@offgrid/features';
+import { modelReadiness, type Readiness } from '@Zamdai/features';
 import { useAppStore } from '../stores';
 import { useRemoteServerStore } from '../stores/remoteServerStore';
 import { remoteServerManager } from '../services/remoteServerManager';
